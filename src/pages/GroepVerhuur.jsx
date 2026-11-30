@@ -155,7 +155,7 @@ const GroepVerhuurData = {
     },
     {
       number: 15,
-      title: "klik op Abonnementennummer",
+      title: "klik op Ordernummer",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/gv/gv15.jpeg`,
@@ -375,7 +375,7 @@ const GroepVerhuurData = {
     },
     {
       number: 45,
-      title: "klik op Abonnementennummer",
+      title: "klik op Ordernummer",
       instruction:
         ".",
       image: `${import.meta.env.BASE_URL}/media/administrations/gv/gv45.jpeg`,

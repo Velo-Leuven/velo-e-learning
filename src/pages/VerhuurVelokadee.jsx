@@ -280,7 +280,7 @@ const VerhuurVelokadeeData = {
     },
     {
       number: 37,
-      title: "Klik op Bevestigen/Ophalen en Bevestigen",
+      title: "Klik op Bevestigen / Ophalen en Bevestigen",
       instruction:
         ".",
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv37.jpeg`,
