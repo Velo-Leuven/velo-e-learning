@@ -129,7 +129,7 @@ function VeloELearning() {
         activePage="Home"
       />
 
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-3xl">
 
         {/* Header */}
         <div className="mb-12 text-center">

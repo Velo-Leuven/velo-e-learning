@@ -1,5 +1,5 @@
- 
-import React from "react";
+
+import React, { useState } from "react";
 import { supabase } from "../supabase";
 
 function Navbar({
@@ -9,6 +9,8 @@ function Navbar({
   onTechnicalForTalentClick,
   activePage,
 }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   const handleLogout = async () => {
     const { error } = await supabase.auth.signOut();
 
@@ -17,15 +19,29 @@ function Navbar({
     }
   };
 
-  return (
-    <nav className="mb-8 bg-gray-900 px-6 py-4 text-white font-bold shadow-lg">
-      <div className="mx-auto flex max-w-7xl items-center justify-between">
+  const handleNavigation = (callback) => {
+    callback();
+    setMenuOpen(false);
+  };
 
-        {/* Logo */}
-        <div className="flex items-center gap-3">
+  const navClass = (page) =>
+    `block w-full text-left transition ${
+      activePage === page
+        ? "text-blue-400"
+        : "text-white hover:text-blue-400"
+    }`;
+
+  return (
+    <nav className="relative mb-8 bg-gray-900 px-4 py-4 text-white font-bold shadow-lg">
+      <div className="mx-auto max-w-7xl">
+
+        {/* Logo and Mobile Menu Button */}
+        <div className="flex items-center justify-between">
+
+          {/* Logo */}
           <button
-            onClick={onHomeClick}
-            className="flex items-center gap-3 cursor-pointer"
+            onClick={() => handleNavigation(onHomeClick)}
+            className="flex items-center gap-2 cursor-pointer"
             aria-label="Go to Home"
           >
             <img
@@ -34,68 +50,112 @@ function Navbar({
               className="h-10 w-auto object-contain"
             />
 
-            <span className="text-xl font-bold">
+            <span className="text-base sm:text-xl font-bold">
               E-Learning Platform
             </span>
           </button>
-        </div>
 
-        {/* Navigation */}
-        <div className="flex items-center gap-8">
+          {/* Desktop Navigation */}
+         <div className="hidden lg:flex items-center gap-6 whitespace-nowrap">
 
+            <button
+              onClick={onHomeClick}
+              className={navClass("Home")}
+            >
+              Home
+            </button>
+
+            <button
+              onClick={onAdministrationClick}
+              className={navClass("Administration")}
+            >
+              Administration
+            </button>
+
+            <button
+              onClick={onTechnicalTrainingClick}
+              className={navClass("Technical Training")}
+            >
+              Technical Training
+            </button>
+
+            <button
+              onClick={onTechnicalForTalentClick}
+              className={navClass("Technical For Talent")}
+            >
+              Technical For Talent
+            </button>
+
+            {/* Logout */}
+            <button
+              onClick={handleLogout}
+              className="rounded-lg bg-red-600 px-4 py-2 text-white transition hover:bg-red-700 cursor-pointer"
+            >
+              Logout
+            </button>
+
+          </div>
+
+          {/* Mobile Hamburger Button */}
           <button
-            onClick={onHomeClick}
-            className={`transition ${
-              activePage === "Home"
-                ? "text-blue-400"
-                : "text-white hover:text-blue-400"
-            }`}
+            onClick={() => setMenuOpen(!menuOpen)}
+           className="lg:hidden flex flex-col justify-center items-center gap-1.5 p-2 rounded-lg hover:bg-gray-700 cursor-pointer"
+            aria-label="Toggle navigation menu"
+            aria-expanded={menuOpen}
           >
-            Home
-          </button>
-
-          <button
-            onClick={onAdministrationClick}
-            className={`transition ${
-              activePage === "Administration"
-                ? "text-blue-400"
-                : "text-white hover:text-blue-400"
-            }`}
-          >
-            Administration
-          </button>
-
-          <button
-            onClick={onTechnicalTrainingClick}
-            className={`transition ${
-              activePage === "Technical Training"
-                ? "text-blue-400"
-                : "text-white hover:text-blue-400"
-            }`}
-          >
-            Technical Training
-          </button>
-
-          <button
-            onClick={onTechnicalForTalentClick}
-            className={`transition ${
-              activePage === "Technical For Talent"
-                ? "text-blue-400"
-                : "text-white hover:text-blue-400"
-            }`}
-          >
-            Technical For Talent
-          </button>
-
-          {/* Logout */}
-          <button
-            onClick={handleLogout}
-            className="rounded-lg bg-red-600 px-4 py-2 text-white transition hover:bg-red-700 cursor-pointer"
-          >
-            Logout
+            <span className="h-0.5 w-7 bg-white rounded"></span>
+            <span className="h-0.5 w-7 bg-white rounded"></span>
+            <span className="h-0.5 w-7 bg-white rounded"></span>
           </button>
 
         </div>
+
+        {/* Mobile Navigation Menu */}
+        {menuOpen && (
+          <div className="md:hidden mt-4 border-t border-gray-700 pt-4 flex flex-col gap-5">
+
+            <button
+              onClick={() => handleNavigation(onHomeClick)}
+              className={navClass("Home")}
+            >
+              Home
+            </button>
+
+            <button
+              onClick={() => handleNavigation(onAdministrationClick)}
+              className={navClass("Administration")}
+            >
+              Administration
+            </button>
+
+            <button
+              onClick={() => handleNavigation(onTechnicalTrainingClick)}
+              className={navClass("Technical Training")}
+            >
+              Technical Training
+            </button>
+
+            <button
+              onClick={() => handleNavigation(onTechnicalForTalentClick)}
+              className={navClass("Technical For Talent")}
+            >
+              Technical For Talent
+            </button>
+
+            {/* Mobile Logout */}
+            <button
+              onClick={() => {
+                setMenuOpen(false);
+                handleLogout();
+              }}
+              className="w-full rounded-lg bg-red-600 px-4 py-2 text-white text-center transition hover:bg-red-700 cursor-pointer"
+            >
+              Logout
+            </button>
+
+          </div>
+        )}
+
       </div>
     </nav>
   );
