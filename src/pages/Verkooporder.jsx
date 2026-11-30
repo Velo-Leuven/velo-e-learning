@@ -259,7 +259,7 @@ function Verkooporder({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
 
           <div className="flex items-center gap-4">
 
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gray-900 text-xl font-bold text-white">
+            <div className="flex h-12 w-12 items-center shrink-0 justify-center rounded-full bg-gray-900 text-xl font-bold text-white">
               {step.number}
             </div>
 

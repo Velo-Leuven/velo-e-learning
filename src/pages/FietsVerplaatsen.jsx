@@ -253,7 +253,7 @@ function FietsVerplaatsen({
 
           <div className="flex items-center gap-4">
 
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gray-900 text-xl font-bold text-white">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gray-900 text-xl font-bold text-white">
               {step.number}
             </div>
 
