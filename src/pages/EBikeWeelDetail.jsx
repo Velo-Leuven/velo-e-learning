@@ -1,4 +1,4 @@
- import React, { useState } from "react";
+ import React, { useState, useEffect } from "react";
  import Navbar from "../components/Navbar";
 
 const EBikeWeelData = {
@@ -140,6 +140,13 @@ const EBikeWeelData = {
 
 function EBikeWeelDetail({  procedure, bike, onBack, onHomeClick, onAdministrationClick,onTechnicalTrainingClick,onTechnicalForTalentClick  }) {
   const [currentStep, setCurrentStep] = useState(0);
+  useEffect(() => {
+        window.scrollTo({
+          top: 0,
+          left: 0,
+          behavior: "instant",
+        });
+      }, []); 
 
   const data = EBikeWeelData[procedure.name];
 
@@ -148,14 +155,14 @@ function EBikeWeelDetail({  procedure, bike, onBack, onHomeClick, onAdministrati
   const nextStep = () => {
     if (currentStep < data.steps.length - 1) {
       setCurrentStep(currentStep + 1);
-      window.scrollTo({ top: 0, behavior: "smooth" });
+     
     }
   };
 
   const previousStep = () => {
     if (currentStep > 0) {
       setCurrentStep(currentStep - 1);
-      window.scrollTo({ top: 0, behavior: "smooth" });
+     
     }
   };
    const handleTechnicalTrainingNavigation = () => {

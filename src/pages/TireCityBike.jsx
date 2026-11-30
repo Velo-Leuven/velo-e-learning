@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState,useEffect } from "react";
 import Navbar from "../components/Navbar";
 
 const CityBikeTireData = {
@@ -78,6 +78,13 @@ function TireCityBike({  bike, onBack ,  onHomeClick,
   onTechnicalTrainingClick,
   onTechnicalForTalentClick,}) {
   const [currentStep, setCurrentStep] = useState(0);
+  useEffect(() => {
+      window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: "instant",
+      });
+    }, []); 
 
  // Handle navigation back to the main pages
   const handleHomeNavigation = () => {
@@ -105,14 +112,14 @@ function TireCityBike({  bike, onBack ,  onHomeClick,
   const nextStep = () => {
     if (currentStep < CityBikeTireData.steps.length - 1) {
       setCurrentStep(currentStep + 1);
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      
     }
   };
 
   const previousStep = () => {
     if (currentStep > 0) {
       setCurrentStep(currentStep - 1);
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      
     }
   };
 
