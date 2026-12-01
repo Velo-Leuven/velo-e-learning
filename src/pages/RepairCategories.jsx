@@ -70,6 +70,7 @@ function RepairCategories({
         onAdministrationClick={onAdministrationClick}
         onTechnicalTrainingClick={onTechnicalTrainingClick}
         onTechnicalForTalentClick={onTechnicalForTalentClick}
+        biketype={admin}
       />
     );
   }
@@ -84,6 +85,7 @@ function RepairCategories({
         onAdministrationClick={onAdministrationClick}
         onTechnicalTrainingClick={onTechnicalTrainingClick}
         onTechnicalForTalentClick={onTechnicalForTalentClick}
+        
       />
     );
   }
@@ -98,6 +100,7 @@ function RepairCategories({
         onAdministrationClick={onAdministrationClick}
         onTechnicalTrainingClick={onTechnicalTrainingClick}
         onTechnicalForTalentClick={onTechnicalForTalentClick}
+       
       />
     );
   }
@@ -112,6 +115,7 @@ function RepairCategories({
         onAdministrationClick={onAdministrationClick}
         onTechnicalTrainingClick={onTechnicalTrainingClick}
         onTechnicalForTalentClick={onTechnicalForTalentClick}
+        
       />
     );
   }
@@ -126,6 +130,7 @@ function RepairCategories({
         onAdministrationClick={onAdministrationClick}
         onTechnicalTrainingClick={onTechnicalTrainingClick}
         onTechnicalForTalentClick={onTechnicalForTalentClick}
+        
       />
     );
   }
@@ -140,6 +145,7 @@ function RepairCategories({
         onAdministrationClick={onAdministrationClick}
         onTechnicalTrainingClick={onTechnicalTrainingClick}
         onTechnicalForTalentClick={onTechnicalForTalentClick}
+        
       />
     );
   }

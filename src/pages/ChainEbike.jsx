@@ -73,7 +73,7 @@ const EBikeChainData = {
     
 };
 
-function ChainEBike({bike, onBack, onHomeClick,
+function ChainEBike({admin, onBack, onHomeClick,
   onAdministrationClick,
   onTechnicalTrainingClick,
   onTechnicalForTalentClick, }) {
@@ -166,8 +166,8 @@ function ChainEBike({bike, onBack, onHomeClick,
             ⛓️
           </div>
 
-          <h1 className="mt-5 text-4xl font-bold text-gray-900">
-            .....
+          <h1 className="mt-5 text-4xl font-bold text-red-600">
+          {admin.name}
           </h1>
 
          
@@ -231,7 +231,7 @@ function ChainEBike({bike, onBack, onHomeClick,
 {currentStep === 0 && EBikeChainData.video && (
   <div className="mt-10">
     
-    <h2 className="mb-4 text-xl font-semibold text-gray-900">
+    <h2 className="mb-4 text-xl font-semibold text-red-600">
       🎥 Instructional Video
     </h2>
 

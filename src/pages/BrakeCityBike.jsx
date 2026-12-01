@@ -68,15 +68,15 @@ const CityBikeBrakeData = {
           "Spin the wheel and check that it rotates freely. Check the brake and make sure the wheel is securely installed.",
       },
     ],
-    video: "/media/wheel/front-wheel.mp4",
+     video: `${import.meta.env.BASE_URL}media/administrations/fh/fhvideo.mp4`,
   
     
 };
 
-function BrakeCityBike({  bike, onBack, onHomeClick,
+function BrakeCityBike({ admin, onBack, onHomeClick,
   onAdministrationClick,
   onTechnicalTrainingClick,
-  onTechnicalForTalentClick, }) {
+  onTechnicalForTalentClick,  }) {
   const [currentStep, setCurrentStep] = useState(0);
   useEffect(() => {
       window.scrollTo({
@@ -165,16 +165,20 @@ function BrakeCityBike({  bike, onBack, onHomeClick,
 
         {/* Procedure header */}
         <div className="text-center">
+         
 
           <div className="text-6xl">
             🛑
           </div>
+              
+            <p className="mt-4 text-4xl font-bold text-red-600">
+              {admin.name} 
+            </p>
 
-          <h1 className="mt-5 text-4xl font-bold text-gray-900">
-           ......
-          </h1>
+           
+         
 
-          
+        
 
         </div>
 
@@ -235,7 +239,7 @@ function BrakeCityBike({  bike, onBack, onHomeClick,
 {currentStep === 0 && CityBikeBrakeData.video && (
   <div className="mt-10">
     
-    <h2 className="mb-4 text-xl font-semibold text-gray-900">
+    <h2 className="mb-4 text-xl font-semibold text-red-600">
       🎥 Instructional Video
     </h2>
 

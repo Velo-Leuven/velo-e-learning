@@ -72,7 +72,7 @@ const SWUGOChainData = {
     
 };
 
-function ChainSWUGO({ bike, onBack, onHomeClick,
+function ChainSWUGO({ admin, onBack, onHomeClick,
   onAdministrationClick,
   onTechnicalTrainingClick,
   onTechnicalForTalentClick, }) {
@@ -165,8 +165,8 @@ function ChainSWUGO({ bike, onBack, onHomeClick,
             ⛓️
           </div>
 
-          <h1 className="mt-5 text-4xl font-bold text-gray-900">
-            .....
+          <h1 className="mt-5 text-4xl font-bold text-red-600">
+            {admin.name}
           </h1>
 
          
@@ -230,7 +230,7 @@ function ChainSWUGO({ bike, onBack, onHomeClick,
 {currentStep === 0 && SWUGOChainData.video && (
   <div className="mt-10">
     
-    <h2 className="mb-4 text-xl font-semibold text-gray-900">
+    <h2 className="mb-4 text-xl font-semibold text-red-600">
       🎥 Instructional Video
     </h2>
 

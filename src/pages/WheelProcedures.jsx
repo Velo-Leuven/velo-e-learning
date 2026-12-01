@@ -25,7 +25,7 @@ function WheelProcedures({
   onHomeClick,
   onAdministrationClick,
   onTechnicalTrainingClick,
-  onTechnicalForTalentClick,
+  onTechnicalForTalentClick, biketype,
 }) {
   const [selectedProcedure, setSelectedProcedure] = useState(null);
 
@@ -71,6 +71,7 @@ function WheelProcedures({
         onAdministrationClick={handleAdministrationNavigation}
         onTechnicalTrainingClick={handleTechnicalTrainingNavigation}
         onTechnicalForTalentClick={handleTechnicalForTalentNavigation}
+        biketype={biketype}
       />
     );
   }

@@ -73,7 +73,7 @@ const CityBikeLightsData = {
     
 };
 
-function LightsCityBike({  bike, onBack, onHomeClick,
+function LightsCityBike({  admin, onBack, onHomeClick,
   onAdministrationClick,
   onTechnicalTrainingClick,
   onTechnicalForTalentClick, }) {
@@ -166,9 +166,9 @@ function LightsCityBike({  bike, onBack, onHomeClick,
             💡
           </div>
 
-          <h1 className="mt-5 text-4xl font-bold text-gray-900">
-            .....
-          </h1>
+          <p className="mt-5 text-4xl font-bold text-red-600">
+             {admin.name}
+          </p>
 
         
 
@@ -231,7 +231,7 @@ function LightsCityBike({  bike, onBack, onHomeClick,
 {currentStep === 0 && CityBikeLightsData.video && (
   <div className="mt-10">
     
-    <h2 className="mb-4 text-xl font-semibold text-gray-900">
+    <h2 className="mb-4 text-xl font-semibold text-red-600">
       🎥 Instructional Video
     </h2>
 

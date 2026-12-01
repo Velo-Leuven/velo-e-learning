@@ -6,33 +6,35 @@ const procedureData = {
     time: "10 minutes",
 
     tools: [
-      "Allen key",
-      "Torque wrench",
-      "Bike repair stand",
+      "Steeksleutel (15 mm)",
+      "Verstelbare moersleutel",
+      "Bandenlichters",
+      "Werkhandschoenen",
     ],
 
     steps: [
       {
         number: 1,
-        title: "Prepare the bike",
+        title: "Voorbereiding de fiets",
         instruction:
-          "Place the bicycle securely on the repair stand. Make sure the bike is stable before starting the repair.",
-        image: `${import.meta.env.BASE_URL}/media/wheel/front-wheel-step1.jpg`,
+          "Zet de fiets op stabiele plek en verzamel nodige greedschap.",
+        image: `${import.meta.env.BASE_URL}/media/wheel/fw1.jpeg`,
       },
       {
         number: 2,
-        title: "Release the brake",
+        title: "Voorwiel verwijderen",
         instruction:
-          "Release the front brake so that the wheel can be removed safely.",
+          "Maak de asmoeren los met een sleutel en haal het voorwiel eruit.",
         warning:
           "Make sure the brake is completely released before removing the wheel.",
-          image: `${import.meta.env.BASE_URL}/media/wheel/front-wheel-step1.jpg`,
+          image: `${import.meta.env.BASE_URL}/media/wheel/fw2.jpeg`,
       },
       {
         number: 3,
-        title: "Remove the axle",
+        title: "Nieuw voorwiel plaatsen",
         instruction:
-          "Use the correct tool to loosen the front axle. Keep the axle and washers in a safe place.",
+          "Zet het nieuwe voorwiel in de vork en plaats de as en draai de moeren vast.",
+           image: `${import.meta.env.BASE_URL}/media/wheel/fw3.jpeg`,
       },
       {
         number: 4,
@@ -67,7 +69,7 @@ const procedureData = {
           "Spin the wheel and check that it rotates freely. Check the brake and make sure the wheel is securely installed.",
       },
     ],
-    video: "/media/wheel/front-wheel.mp4",
+   video: `${import.meta.env.BASE_URL}media/administrations/fh/`,
   },
 
   "Change Rear Wheel": {
@@ -133,11 +135,11 @@ const procedureData = {
           "Perform a complete safety check before returning the bicycle to the customer.",
       },
     ],
-     video: "/media/wheel/front-wheel.mp4",
+    video: `${import.meta.env.BASE_URL}media/administrations/fh/`,
   },
 };
 
-function ProcedureDetail({ procedure, bike, onBack, onHomeClick, onAdministrationClick,onTechnicalTrainingClick,onTechnicalForTalentClick }) {
+function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrationClick,onTechnicalTrainingClick,onTechnicalForTalentClick , biketype,}) {
   const [currentStep, setCurrentStep] = useState(0);
   useEffect(() => {
         window.scrollTo({
@@ -216,8 +218,8 @@ function ProcedureDetail({ procedure, bike, onBack, onHomeClick, onAdministratio
             {procedure.name}
           </h1>
 
-          <p className="mt-3 text-lg text-gray-400">
-            {/* {bike.name} */}
+          <p className="mt-3 text-3xl font-bold text-yellow-600">
+            {biketype.name}
           </p>
 
         </div>
