@@ -25,7 +25,7 @@ function Navbar({
   };
 
   const navClass = (page) =>
-    `block w-full text-left transition ${
+    `block w-full text-left transition cursor-pointer ${
       activePage === page
         ? "text-blue-400"
         : "text-white hover:text-blue-400"
