@@ -1013,6 +1013,32 @@ const scrollToTop = () => {
   const handleBack = () => {
     setSelectedBike(null);
   };
+  const [showChapterFilter, setShowChapterFilter] = useState(false);
+  const [selectedChapterIds, setSelectedChapterIds] = useState(
+  chapters.map((chapter) => chapter.id)
+);
+
+const allSelected = selectedChapterIds.length === chapters.length;
+
+const toggleAllChapters = () => {
+  if (allSelected) {
+    setSelectedChapterIds([]);
+  } else {
+    setSelectedChapterIds(chapters.map((chapter) => chapter.id));
+  }
+};
+
+const toggleChapter = (chapterId) => {
+  setSelectedChapterIds((prev) =>
+    prev.includes(chapterId)
+      ? prev.filter((id) => id !== chapterId)
+      : [...prev, chapterId]
+  );
+};
+
+const filteredChapters = chapters.filter((chapter) =>
+  selectedChapterIds.includes(chapter.id)
+);
 
   // PDF viewer
   if (selectedChapter) {
@@ -1048,32 +1074,7 @@ const scrollToTop = () => {
     );
   }
 
-const [showChapterFilter, setShowChapterFilter] = useState(false);
-  const [selectedChapterIds, setSelectedChapterIds] = useState(
-  chapters.map((chapter) => chapter.id)
-);
 
-const allSelected = selectedChapterIds.length === chapters.length;
-
-const toggleAllChapters = () => {
-  if (allSelected) {
-    setSelectedChapterIds([]);
-  } else {
-    setSelectedChapterIds(chapters.map((chapter) => chapter.id));
-  }
-};
-
-const toggleChapter = (chapterId) => {
-  setSelectedChapterIds((prev) =>
-    prev.includes(chapterId)
-      ? prev.filter((id) => id !== chapterId)
-      : [...prev, chapterId]
-  );
-};
-
-const filteredChapters = chapters.filter((chapter) =>
-  selectedChapterIds.includes(chapter.id)
-);
 
   // Chapter list
   return (
