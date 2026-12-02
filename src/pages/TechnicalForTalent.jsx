@@ -7,10 +7,10 @@ const chapters = [
     id: 1,
     title: "Soorten fietsen en de wet",
     description: (
-      <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+      
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
           <li>De geschiedenis van de fiets</li>
           <li>De definitie van de fiets</li>
           <li>De klassieke fiets</li>
@@ -25,7 +25,7 @@ const chapters = [
           <li>Fietsen en de wet</li>
           <li>Vul in</li>
         </ol>
-      </div>
+      
     ),
     pdf:`${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 1 soorten fietsen en de wet.pdf`,
   },
@@ -34,10 +34,9 @@ const chapters = [
     id: 2,
     title: "De binnen en buitenband",
     description: (
-      <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
           <li>De taken van een band</li>
           <li>Waaruit is een fietsband opgebouwd?</li>
           <li>Waaruit is een tube opgebouwd?</li>
@@ -60,7 +59,7 @@ const chapters = [
           <li>Vul in</li>
           <li>Praktijk</li>
         </ol>
-      </div>
+      
     ),
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 2 banden.pdf`,
   },
@@ -69,10 +68,10 @@ const chapters = [
     id: 3,
     title: "Mechanica in de fietstechniek",
     description: (
-      <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+      
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
           <li>Elektrisch meten</li>
           <li>Mechanisch meten
             <ol className="mt-2 list-[upper-alpha] pl-6">
@@ -92,6 +91,8 @@ const chapters = [
               <li>Schroefdraad meten</li>
               <li>Luchtdruk meten</li>
             </ol>
+            </li>
+            
       <li>Schroefdraadverbindingen
 
        <ol className="mt-2 list-[lower-alpha] pl-6">
@@ -105,7 +106,7 @@ const chapters = [
 
       </li>
 
-          </li>
+          
           
           <li>Kabelverbindingen
            <ol className="mt-2 list-[upper-alpha] pl-6">
@@ -139,7 +140,7 @@ const chapters = [
 
           
         </ol>
-      </div>
+      
     ),
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 3 mech elektr meten verbindingen.pdf`,
   },
@@ -147,10 +148,10 @@ const chapters = [
   {
     id: 4,
     title: "Remmen",
-    description: <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+    description: 
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
           <li>Geschiedenis van de rem
             <ol className="mt-2 list-[lower-alpha] pl-6">
               <li>De Fixie, de spoonbrake en de duck’s rollerbrake</li>
@@ -175,13 +176,14 @@ const chapters = [
               
               
             </ol>
+            </li>
              <li>Remblokken</li>
               <li>Test van het hoofdstuk</li>
               <li>Remmen in de 21e eeuw</li>
 
-          </li>
+          
         </ol>
-        </div>
+        
             
             ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 4. remmen.pdf`,
@@ -190,10 +192,10 @@ const chapters = [
   {
     id: 5,
     title: "Wielen",
-    description: <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+    description: 
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
           <li>Inleiding</li>
           <li>Eigenschappen van een goed wiel</li>
           <li>Velgen</li>
@@ -224,7 +226,7 @@ const chapters = [
           <li>Het richten van het wiel</li>
           <li>Het vervangen van gebroken spaken</li>
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 5 wielen.pdf`,
   },
 
@@ -232,10 +234,10 @@ const chapters = [
     id: 6,
     title: "Reinigen",
     description:
-      <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+      
+        
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"><h3 className="mb-2 font-bold">Inhoud</h3>
           <li>Fietsvriendelijk reinigen</li>
           <li>De juiste reinigingsvolgorde  <ol className="mt-2 list-none pl-6">
               <li>Reinigen met water</li>
@@ -273,7 +275,7 @@ const chapters = [
           </li>
          
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 6 reinigen.pdf`,
   },
 
@@ -281,10 +283,10 @@ const chapters = [
     id: 7,
     title: "Verlichting en elektriciteit",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+        
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"><h3 className="mb-2 font-bold">Inhoud</h3>
           <li>Wat is elektriciteit ?    <ol className="mt-2 list-none pl-6">
           <li>Elektrische spanning  </li>
           <li>Elektrische stroom</li>
@@ -305,24 +307,24 @@ const chapters = [
               
             </ol>  </li>
          <li>De kern van dit hoofdstuk</li>
-         <li>Verlichting: opgelet <ol className="mt-2 list-none pl-6">Dynamopositie</ol></li>
+         <li>Verlichting: opgelet <ol className="mt-2 list-none pl-6"><li>Dynamopositie</li></ol></li>
          <li>Kabels<ol className="mt-2 list-none pl-6">
           <li>Batterijverlichting vs dynamo’s</li>
           <li>Oorzaken van defecten</li>
           
           </ol></li>
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 7. verlichting en electriciteit.pdf`,
   },
   {
     id: 8,
     title: "Groepen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
           <li>Introductie  </li>
@@ -330,17 +332,17 @@ const chapters = [
          <li>MTB groepen </li>
          <li>Het zelf opbouwen van een fiets</li>
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 8.groepen.pdf`,
   },
   {
     id: 9,
     title: "Steekassen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
           <li>Wat is een steekas en hoe verschilt die van “gewone” assen?  </li>
@@ -380,17 +382,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 9.steekassen.pdf`,
   },
   {
     id: 10,
     title: "Balhoofden",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
           <li>Wat is een balhoofd?
@@ -426,7 +428,7 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 10 balhoofden.pdf`,
   },
 
@@ -434,10 +436,10 @@ const chapters = [
     id: 11.1,
     title: "Aandrijving",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
           <li>Overzicht achternaven (excl. remsystemen, zie 1e jaar)
@@ -457,7 +459,7 @@ const chapters = [
             
             
               </li>
-         <li>Overzicht kettingen</li>
+         <li>Overzicht kettingen
         
  <ol className="mt-2 list-none pl-6">
                    <li>De ketting</li>
@@ -469,6 +471,7 @@ const chapters = [
 
 
                     </ol>
+                    </li>
                     <li>Iets over de compatibiliteit van kettingen en tandwielen</li>
                     <li>Soorten sluitingen van de ketting</li>
                     <li>Juiste kettingspanning</li>
@@ -488,13 +491,13 @@ const chapters = [
 
 
 
-                   </li>
+                
                   
 
 
                  </ol>
 
-
+</li>
        
         
 
@@ -502,17 +505,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 11.1 Aandrijving.pdf`,
   },
   {
     id: 11.2,
     title: "Trapassen en crankstellen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
           <li>Trapassen
@@ -561,17 +564,17 @@ const chapters = [
 </li>
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 11.2 trapassen en cranks.pdf`,
   },
    {
     id: 11.3,
     title: "Kettinglijn",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
           <li>Wat betekent het begrip “kettinglijn”?
@@ -612,17 +615,17 @@ const chapters = [
 </li>
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 11.3 kettinglijn.pdf`,
   },
   {
     id: 12,
     title: "Derailleurs",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
           <li>Vooraf: ketting, kabels, ...
@@ -647,17 +650,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 12 Derailleurs afstellen.pdf`,
   },
   {
     id: 12.3,
     title: "Voorderailleurs",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
          
@@ -678,17 +681,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 12-3 Derailleurs afstellen.pdf`,
   },
   {
     id: 13,
     title: "Hydraulische remmen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
          
@@ -716,17 +719,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 13. hydraulische remmen.pdf`,
   },
   {
     id: 14.1,
     title: "Veringen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+     
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">   <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
          
@@ -758,17 +761,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 14-1 vering.pdf`,
   },
    {
     id: 14.2,
     title: "Onderhoud van veringen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
         
           
          
@@ -806,17 +809,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 14-2 vering onderhoud.pdf`,
   },
    {
     id: 15,
     title: "Elektrische fietsen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+     
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">   <h3 className="mb-2 font-bold">Inhoud</h3>
         
          <li>Types elektrische fietsen</li>
          <li>Batterijen voor elektrische fietsen</li>
@@ -825,17 +828,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 15 elektrische fietsen.pdf`,
   },
   {
     id: 16,
     title: "Elektrische schakelen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
         
          <li>Waarom elektronisch schakelen ?</li>
          <li>Geschiedenis van elektronisch schakelen in een notendop:</li>
@@ -854,17 +857,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 16 elektronisch schakelen.pdf`,
   },
   {
     id: 17,
     title: "Riemaandrijving",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+       
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6"> <h3 className="mb-2 font-bold">Inhoud</h3>
         
          <li>Ketting of riem?
                 <ol className="mt-2 list-none pl-6">
@@ -883,17 +886,17 @@ const chapters = [
         <li>Een buitenbeentje: de cardan</li>
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 17 riemaandrijving.pdf`,
   },
   {
     id: 18.1,
     title: "Naafversnellingen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
         
         
          <li>Derailleur of naafversnelling</li>
@@ -921,17 +924,17 @@ const chapters = [
             <li>Alfine</li>
             <li>Kennischeck</li>
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 18.1 interne versnellingsnaven.pdf`,
   },
    {
     id: 18.2,
     title: "Naaf- en trapasversnellingen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
         
          <li>Rohloff</li>
          <li>Nuvinci / Enviolo</li>
@@ -950,17 +953,17 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}/media/technical-talent/Hoofdstuk 18.2 naaf en trapasversnellingen.pdf`,
   },
   {
     id: 19,
     title: "Geometrie van fietsen",
     description:
-     <div>
-        <h3 className="mb-2 font-bold">Inhoud</h3>
+     
+      
 
-        <ol className="list-decimal pl-6">
+        <ol className="list-decimal pl-6">  <h3 className="mb-2 font-bold">Inhoud</h3>
         
          <li>Introductie</li>
          <li>De ergonomie van een fiets</li>
@@ -968,7 +971,7 @@ const chapters = [
 
         
         </ol>
-        </div>,
+        ,
     pdf: `${import.meta.env.BASE_URL}media/technical-talent/Hoofdstuk 19. Geometrie van fietsen.pdf`,
   }
   
@@ -1045,6 +1048,33 @@ const scrollToTop = () => {
     );
   }
 
+const [showChapterFilter, setShowChapterFilter] = useState(false);
+  const [selectedChapterIds, setSelectedChapterIds] = useState(
+  chapters.map((chapter) => chapter.id)
+);
+
+const allSelected = selectedChapterIds.length === chapters.length;
+
+const toggleAllChapters = () => {
+  if (allSelected) {
+    setSelectedChapterIds([]);
+  } else {
+    setSelectedChapterIds(chapters.map((chapter) => chapter.id));
+  }
+};
+
+const toggleChapter = (chapterId) => {
+  setSelectedChapterIds((prev) =>
+    prev.includes(chapterId)
+      ? prev.filter((id) => id !== chapterId)
+      : [...prev, chapterId]
+  );
+};
+
+const filteredChapters = chapters.filter((chapter) =>
+  selectedChapterIds.includes(chapter.id)
+);
+
   // Chapter list
   return (
     <div
@@ -1076,10 +1106,70 @@ const scrollToTop = () => {
           <p className="mt-3 text-2xl text-white font-serif tracking-wide background-clip-text  bg-gradient-to-r from-red-200 to-pink-800">
             Slecteer een hoofdstuk om de cursus slides te openen.
           </p>
-        </div>
+          
+{/* Collapsible chapter filter */}
+<div className="mx-auto mt-8 mb-8 max-w-5xl rounded-xl bg-white shadow-md">
+
+  {/* Filter header */}
+  <button
+    type="button"
+    onClick={() => setShowChapterFilter(!showChapterFilter)}
+    className="flex w-full cursor-pointer items-center justify-between rounded-xl p-5 text-left hover:bg-gray-50"
+  >
+    <div>
+      <h2 className="font-semibold text-red-600 ">
+        Filter hoofdstukken
+      </h2>
+      <p className="mt-1 text-sm text-gray-500">
+        {selectedChapterIds.length} van {chapters.length} hoofdstukken geselecteerd
+      </p>
+    </div>
+
+    <span className="text-2xl text-blue-600">
+      {showChapterFilter ? "▲" : "▼"}
+    </span>
+  </button>
+
+  {/* Checkboxes */}
+  {showChapterFilter && (
+    <div className="border-t p-5">
+
+      <label className="mb-4 flex cursor-pointer items-center gap-3 border-b pb-4 font-semibold text-gray-800">
+        <input
+          type="checkbox"
+          checked={allSelected}
+          onChange={toggleAllChapters}
+          className="h-5 w-5 cursor-pointer accent-red-600"
+        />
+        Alles
+      </label>
+
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {chapters.map((chapter) => (
+          <label
+            key={chapter.id}
+            className="flex cursor-pointer items-center gap-3 rounded-lg border p-3 text-gray-700 hover:bg-gray-100"
+          >
+            <input
+              type="checkbox"
+              checked={selectedChapterIds.includes(chapter.id)}
+              onChange={() => toggleChapter(chapter.id)}
+              className="h-5 w-5 shrink-0 cursor-pointer accent-red-600"
+            />
+
+            <span className="font-semibold">{chapter.id}</span>
+            <span className="text-sm">{chapter.title}</span>
+          </label>
+        ))}
+      </div>
+    </div>
+  )}
+</div>
+
+ </div>       
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {chapters.map((chapter) => (
+          {filteredChapters.map((chapter) => (
             <button
               key={chapter.id}
               onClick={() => setSelectedChapter(chapter)}

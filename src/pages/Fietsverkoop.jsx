@@ -154,34 +154,59 @@ function Fietsverkoop({
             ← Back
           </button>
 
-          <div className="flex items-center gap-2 text-sm text-gray-500">
+         <div className="flex items-center gap-2 text-sm text-gray-500">
 
-            <input
-              type="number"
-              min="1"
-              max={fietsverkoopData.steps.length}
-              value={stepInput}
-              onChange={(e) => setStepInput(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.key === "Enter") {
-                  goToStep(Number(stepInput));
-                }
-              }}
-              onBlur={() => {
-                goToStep(Number(stepInput));
-              }}
-              className="w-12 rounded border border-gray-300 px-2 py-1 text-center"
-            />
+  <div className="flex items-center rounded border border-gray-300 overflow-hidden">
 
-            <span>/ {fietsverkoopData.steps.length}</span>
+    {/* Minus button */}
+   <button
+  type="button"
+  onClick={() => goToStep(Math.max(
+    1,
+    Number(stepInput || 1) - 1
+  ))}
+  className="px-2 py-1 bg-gray-100 hover:bg-gray-200 text-gray-700"
+>
+  −
+</button>
 
-          </div>
+    {/* Number input */}
+    <input
+      type="number"
+      min="1"
+      max={fietsverkoopData.steps.length}
+      value={stepInput}
+      onChange={(e) => setStepInput(e.target.value)}
+      onKeyDown={(e) => {
+        if (e.key === "Enter") {
+          goToStep(Number(stepInput));
+        }
+      }}
+      onBlur={() => {
+        goToStep(Number(stepInput));
+      }}
+      className="w-12 py-1 text-center border-x border-gray-300 outline-none"
+    />
 
-          {/*
-          <span className="text-sm text-gray-500">
-            {currentStep + 1} / {fietsverkoopData.steps.length}
-          </span>
-          */}
+    {/* Plus button */}
+    <button
+  type="button"
+  onClick={() => goToStep(Math.min(
+    fietsverkoopData.steps.length,
+    Number(stepInput || 1) + 1
+  ))}
+  className="px-2 py-1 bg-gray-100 hover:bg-gray-200 text-gray-700"
+>
+  +
+</button>
+
+  </div>
+
+  <span>/ {fietsverkoopData.steps.length}</span>
+
+</div>
+
+          
 
         </div>
 
