@@ -5,11 +5,35 @@ import Navbar from "../components/Navbar";
 const FactuurMakenData = {
   name: "Factuur Maken(met Klantenreferentie)",
 
-    video: `${import.meta.env.BASE_URL}media/administrations/fp/video.mp4`,
+    video: `${import.meta.env.BASE_URL}media/administrations/fm/fmvideo.mp4`,
 
   steps: [
     {
       number: 1,
+      title: "Contact aanmaken",
+      instruction:["Abonnementen maken -> [STEP:5]"],
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm1.jpeg`,
+    },
+    {
+      number: 2,
+      title: "Klik op nieuw",
+      instruction:"",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm2.jpeg`,
+    },
+    {
+      number: 3,
+      title: "Klik op bedrijf",
+      instruction:"",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm3.jpeg`,
+    },
+    {
+      number: 4,
+      title: "Vul alles in en klik op het wolkje",
+      instruction:"",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm4.jpeg`,
+    },
+    {
+      number: 5,
       title: "Klik op Abonnementen knop",
       instruction:
         <ol className="list-decimal pl-6"> <h1 className="font-bold">Om de factuur te kunnen maken moet het abonnement:
@@ -19,170 +43,170 @@ const FactuurMakenData = {
            
             
           </ol>,
-      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm1.jpeg`,
-    },
-    {
-      number: 2,
-      title: "Naam van de klant invullen",
-      instruction:
-        ".................",
-      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm2.jpeg`,
-    },
-    {
-      number: 3,
-      title: "Klik op het abonnement van de klant",
-      instruction:
-        ".................",
-      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm3.jpeg`,
-    },
-    {
-      number: 4,
-      title: "Klik op Factuur Maken knop",
-      instruction:
-        ".................",
-      
-      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm4.jpeg`,
-    },
-
-    {
-      number: 5,
-      title: "Klik op Concept Maken knop",
-      instruction:
-        ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm5.jpeg`,
     },
-
     {
       number: 6,
-      title: "Klik op Overig Info knop",
+      title: "Naam van de klant invullen",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm6.jpeg`,
     },
-
     {
       number: 7,
-      title: "Geef de Klantenreferentie",
+      title: "Klik op het abonnement van de klant",
       instruction:
-        "....................",
+        ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm7.jpeg`,
     },
-
     {
       number: 8,
-      title: "Klik op Bevestigen knop",
+      title: "Klik op Factuur Maken knop",
       instruction:
-        ".............",
+        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm8.jpeg`,
     },
 
     {
       number: 9,
-      title: "Klik op Verzenden knop",
+      title: "Klik op Concept Maken knop",
       instruction:
         ".................",
-        
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm9.jpeg`,
     },
 
     {
       number: 10,
+      title: "Klik op Overig Info knop",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm10.jpeg`,
+    },
+
+    {
+      number: 11,
+      title: "Geef de Klantenreferentie",
+      instruction:
+        "....................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm11.jpeg`,
+    },
+
+    {
+      number: 12,
+      title: "Klik op Bevestigen knop",
+      instruction:
+        ".............",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm12.jpeg`,
+    },
+
+    {
+      number: 13,
+      title: "Klik op Verzenden knop",
+      instruction:
+        ".................",
+        
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm13.jpeg`,
+    },
+
+    {
+      number: 14,
       title: "Klik op Verzenden knop",
       instruction:
         ".................",
        
-      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm10.jpeg`,
-    },
-    {
-      number: 11,
-      title: "Klik op Kassa knop",
-      instruction:
-        ".................",
-      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm11.jpeg`,
-    },
-    {
-      number: 12,
-      title: "Klik op Verkoop Hervatten knop",
-      instruction:
-        ".................",
-      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm12.jpeg`,
-    },
-    {
-      number: 13,
-      title: "Klik op Acties knop",
-      instruction:
-        ".................",
-      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm13.jpeg`,
-    },
-    {
-      number: 14,
-      title: "Klik op Offerte/Order knop",
-      instruction:
-        ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm14.jpeg`,
     },
     {
       number: 15,
-      title: "Zoek de naam van de klant",
+      title: "Klik op Kassa knop",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm15.jpeg`,
     },
     {
       number: 16,
-      title: "Klik op Klant info knop",
+      title: "Klik op Verkoop Hervatten knop",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm16.jpeg`,
     },
     {
       number: 17,
-      title: "Klik op Reken de order af",
+      title: "Klik op Acties knop",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm17.jpeg`,
     },
     {
       number: 18,
-      title: "Klik op Acties knop",
+      title: "Klik op Offerte/Order knop",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm18.jpeg`,
     },
     {
       number: 19,
-      title: "Klik op Klantnotitie knop",
+      title: "Zoek de naam van de klant",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm19.jpeg`,
     },
     {
       number: 20,
-      title: "Klik op Toepassen knop",
+      title: "Klik op Klant info knop",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm20.jpeg`,
     },
     {
       number: 21,
-      title: "Klik op Betaling knop",
+      title: "Klik op Reken de order af",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm21.jpeg`,
     },
     {
       number: 22,
-      title: "Kies de Betaalmethode en klik op Bevestigen knop",
+      title: "Klik op Acties knop",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm22.jpeg`,
     },
     {
       number: 23,
-      title: "Factuur is aangemaakt",
+      title: "Klik op Klantnotitie knop",
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm23.jpeg`,
+    },
+    {
+      number: 24,
+      title: "Klik op Toepassen knop",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm24.jpeg`,
+    },
+    {
+      number: 25,
+      title: "Klik op Betaling knop",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm25.jpeg`,
+    },
+    {
+      number: 26,
+      title: "Kies de Betaalmethode en klik op Bevestigen knop",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm26.jpeg`,
+    },
+    {
+      number: 27,
+      title: "Factuur is aangemaakt",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm27.jpeg`,
     }
   ],
 };
@@ -242,6 +266,55 @@ function FactuurMaken({
       setCurrentStep(stepNumber - 1);
       setStepInput(stepNumber);
     }
+  };
+
+
+   const renderInstruction = (instruction) => {
+    // Support both arrays and normal strings
+    const instructions = Array.isArray(instruction)
+      ? instruction
+      : [instruction];
+  
+    return (
+      <ul className="list-disc pl-6 space-y-2">
+        {instructions.map((item, index) => {
+          if (typeof item !== "string") {
+            return <li key={index}>{item}</li>;
+          }
+  
+          const parts = item.split(/(\[STEP:\d+\])/g);
+  
+          return (
+            <li key={index}>
+              {parts.map((part, partIndex) => {
+                const match = part.match(/\[STEP:(\d+)\]/);
+  
+                if (match) {
+                  const stepNumber = Number(match[1]);
+  
+                  return (
+                    <button
+                      key={partIndex}
+                      type="button"
+                      onClick={() => goToStep(stepNumber)}
+                      className="text-blue-600 underline font-semibold hover:text-blue-800"
+                    >
+                      Step {stepNumber}
+                    </button>
+                  );
+                }
+  
+                return (
+                  <React.Fragment key={partIndex}>
+                    {part}
+                  </React.Fragment>
+                );
+              })}
+            </li>
+          );
+        })}
+      </ul>
+    );
   };
 
   return (
@@ -437,7 +510,7 @@ function FactuurMaken({
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
-              {step.instruction}
+             {renderInstruction(step.instruction)}
             </div>
 
           </div>
