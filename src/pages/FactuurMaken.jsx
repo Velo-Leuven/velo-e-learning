@@ -11,7 +11,7 @@ const FactuurMakenData = {
     {
       number: 1,
       title: "Contact aanmaken",
-      instruction:["Abonnementen maken -> [STEP:5]"],
+      instruction:["Eerst: Contact aanmaken. Al gebeurd? ->","Factuur abonnement FPL -> [STEP:5]","Factuur herstelling -> [STEP:8]","Factuur onderdelen -> [STEP:15]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm1.jpeg`,
     },
     {
