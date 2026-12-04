@@ -13,7 +13,7 @@ const GroepVerhuurData = {
       title: "Klik op Abonnementen knop",
         instruction:
         
-  "Groepsverhuur inleveren? Klik op [STEP:29]. Fiets beschadigd, verloren of gestolen? Klik op [STEP:37]. Transportkosten aanrekenen? Klik op [STEP:51]. ",
+  ["Groepsverhuur inleveren? Klik op [STEP:29].", "Fiets beschadigd, verloren of gestolen? Klik op [STEP:37].", "Transportkosten aanrekenen? Klik op [STEP:51]. "],
         warning: "Vóór je begint moet je de klant aanmaken in Odoo, met de volledige registratie (via Contact > Nieuw).",
       image: `${import.meta.env.BASE_URL}/media/administrations/gv/gv1.jpeg`,
     },
@@ -624,33 +624,51 @@ function GroepVerhuur({
     }
   };
  const renderInstruction = (instruction) => {
-  // If instruction is JSX or another React element, display it directly
-  if (typeof instruction !== "string") {
-    return instruction;
-  }
+  // Support both arrays and normal strings
+  const instructions = Array.isArray(instruction)
+    ? instruction
+    : [instruction];
 
-  const parts = instruction.split(/(\[STEP:\d+\])/g);
+  return (
+    <ul className="list-disc pl-6 space-y-2">
+      {instructions.map((item, index) => {
+        if (typeof item !== "string") {
+          return <li key={index}>{item}</li>;
+        }
 
-  return parts.map((part, index) => {
-    const match = part.match(/\[STEP:(\d+)\]/);
+        const parts = item.split(/(\[STEP:\d+\])/g);
 
-    if (match) {
-      const stepNumber = Number(match[1]);
+        return (
+          <li key={index}>
+            {parts.map((part, partIndex) => {
+              const match = part.match(/\[STEP:(\d+)\]/);
 
-      return (
-        <button
-          key={index}
-          type="button"
-          onClick={() => goToStep(stepNumber)}
-          className="text-blue-600 underline font-semibold hover:text-blue-800 cursor-pointer"
-        >
-          Step {stepNumber}
-        </button>
-      );
-    }
+              if (match) {
+                const stepNumber = Number(match[1]);
 
-    return <React.Fragment key={index}>{part}</React.Fragment>;
-  });
+                return (
+                  <button
+                    key={partIndex}
+                    type="button"
+                    onClick={() => goToStep(stepNumber)}
+                    className="text-blue-600 underline font-semibold hover:text-blue-800"
+                  >
+                    Step {stepNumber}
+                  </button>
+                );
+              }
+
+              return (
+                <React.Fragment key={partIndex}>
+                  {part}
+                </React.Fragment>
+              );
+            })}
+          </li>
+        );
+      })}
+    </ul>
+  );
 };
  
 

@@ -12,7 +12,7 @@ const HandleidingData = {
       number: 1,
       title: "Kassa openen / Ga naar Kassa",
       instruction:
-        "Foutjes / Hoe verwijder ik een product? Klik op [STEP:18]. Hoe annuleer ik een volledige bestelling? Klik op [STEP:19]. Hoe corrigeer ik een fout als ik de betaling al bevestigd heb? Klik op [STEP:21].  Sessie sluiten / Sessie sluiten zonder fouten klik op [STEP:22]. Sessie afsluiten met kasverschil klik op [STEP:28]. Rapporten kassa / Om de kassa-verrichtingen opnieuw te bekijken, ga naar Orders > Orders klik op [STEP:29].",
+        ["Foutjes / Hoe verwijder ik een product? Klik op [STEP:18].", "Hoe annuleer ik een volledige bestelling? Klik op [STEP:19].", "Hoe corrigeer ik een fout als ik de betaling al bevestigd heb? Klik op [STEP:21].", "Sessie sluiten / Sessie sluiten zonder fouten klik op [STEP:22].", "Sessie afsluiten met kasverschil klik op [STEP:28].", "Rapporten kassa / Om de kassa-verrichtingen opnieuw te bekijken, ga naar Orders > Orders klik op [STEP:29]."],
         
       image: `${import.meta.env.BASE_URL}/media/administrations/hk/hk1.jpeg`,
     },
@@ -358,35 +358,53 @@ function HandleidingKassa({
       setStepInput(stepNumber);
     }
   };
-  const renderInstruction = (instruction) => {
-      // If instruction is JSX or another React element, display it directly
-      if (typeof instruction !== "string") {
-        return instruction;
-      }
-    
-      const parts = instruction.split(/(\[STEP:\d+\])/g);
-    
-      return parts.map((part, index) => {
-        const match = part.match(/\[STEP:(\d+)\]/);
-    
-        if (match) {
-          const stepNumber = Number(match[1]);
-    
-          return (
-            <button
-              key={index}
-              type="button"
-              onClick={() => goToStep(stepNumber)}
-              className="text-blue-600 underline font-semibold hover:text-blue-800 cursor-pointer"
-            >
-              Step {stepNumber}
-            </button>
-          );
+ const renderInstruction = (instruction) => {
+  // Support both arrays and normal strings
+  const instructions = Array.isArray(instruction)
+    ? instruction
+    : [instruction];
+
+  return (
+    <ul className="list-disc pl-6 space-y-2">
+      {instructions.map((item, index) => {
+        if (typeof item !== "string") {
+          return <li key={index}>{item}</li>;
         }
-    
-        return <React.Fragment key={index}>{part}</React.Fragment>;
-      });
-    };
+
+        const parts = item.split(/(\[STEP:\d+\])/g);
+
+        return (
+          <li key={index}>
+            {parts.map((part, partIndex) => {
+              const match = part.match(/\[STEP:(\d+)\]/);
+
+              if (match) {
+                const stepNumber = Number(match[1]);
+
+                return (
+                  <button
+                    key={partIndex}
+                    type="button"
+                    onClick={() => goToStep(stepNumber)}
+                    className="text-blue-600 underline font-semibold hover:text-blue-800"
+                  >
+                    Step {stepNumber}
+                  </button>
+                );
+              }
+
+              return (
+                <React.Fragment key={partIndex}>
+                  {part}
+                </React.Fragment>
+              );
+            })}
+          </li>
+        );
+      })}
+    </ul>
+  );
+};
 
   return (
      <div
