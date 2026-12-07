@@ -1,15 +1,16 @@
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, lazy, Suspense } from "react";
 import { Routes, Route, Navigate } from "react-router-dom";
 
 import { supabase } from "./supabase";
 
-import Login from "./pages/Login";
-import SetPassword from "./pages/SetPassword";
-import VeloELearning from "./pages/VeloELearning";
-import Administration from "./pages/Administration";
-import TechnicalTraining from "./pages/TechnicalTraining";
-import TechnicalForTalent from "./pages/TechnicalForTalent";
+// Load pages only when they are needed
+const Login = lazy(() => import("./pages/Login"));
+const SetPassword = lazy(() => import("./pages/SetPassword"));
+const VeloELearning = lazy(() => import("./pages/VeloELearning"));
+const Administration = lazy(() => import("./pages/Administration"));
+const TechnicalTraining = lazy(() => import("./pages/TechnicalTraining"));
+const TechnicalForTalent = lazy(() => import("./pages/TechnicalForTalent"));
 
 function App() {
   const [session, setSession] = useState(null);
@@ -68,107 +69,115 @@ function App() {
   }
 
   return (
-    <Routes>
-      <Route
-        path="/login"
-        element={
-          session ? (
-            <Navigate
-              to={requiresPasswordSetup ? "/set-password" : "/"}
-              replace
-            />
-          ) : (
-            <Login />
-          )
-        }
-      />
-
-      <Route
-  path="/set-password"
-  element={
-    session ? (
-      <SetPassword
-        onComplete={() => setRequiresPasswordSetup(false)}
-      />
-    ) : (
-      <Navigate to="/login" replace />
-    )
-  }
-/>
-
-      <Route
-        path="/"
-        element={
-          session ? (
-            requiresPasswordSetup ? (
-              <Navigate to="/set-password" replace />
+    <Suspense
+      fallback={
+        <div className="p-8 text-center">
+          Loading page...
+        </div>
+      }
+    >
+      <Routes>
+        <Route
+          path="/login"
+          element={
+            session ? (
+              <Navigate
+                to={requiresPasswordSetup ? "/set-password" : "/"}
+                replace
+              />
             ) : (
-              <VeloELearning />
+              <Login />
             )
-          ) : (
-            <Navigate to="/login" replace />
-          )
-        }
-      />
+          }
+        />
 
-      <Route
-        path="/administration"
-        element={
-          session && !requiresPasswordSetup ? (
-            <Administration />
-          ) : (
+        <Route
+          path="/set-password"
+          element={
+            session ? (
+              <SetPassword
+                onComplete={() => setRequiresPasswordSetup(false)}
+              />
+            ) : (
+              <Navigate to="/login" replace />
+            )
+          }
+        />
+
+        <Route
+          path="/"
+          element={
+            session ? (
+              requiresPasswordSetup ? (
+                <Navigate to="/set-password" replace />
+              ) : (
+                <VeloELearning />
+              )
+            ) : (
+              <Navigate to="/login" replace />
+            )
+          }
+        />
+
+        <Route
+          path="/administration"
+          element={
+            session && !requiresPasswordSetup ? (
+              <Administration />
+            ) : (
+              <Navigate
+                to={session ? "/set-password" : "/login"}
+                replace
+              />
+            )
+          }
+        />
+
+        <Route
+          path="/technical-training"
+          element={
+            session && !requiresPasswordSetup ? (
+              <TechnicalTraining />
+            ) : (
+              <Navigate
+                to={session ? "/set-password" : "/login"}
+                replace
+              />
+            )
+          }
+        />
+
+        <Route
+          path="/technicalfortalent"
+          element={
+            session && !requiresPasswordSetup ? (
+              <TechnicalForTalent />
+            ) : (
+              <Navigate
+                to={session ? "/set-password" : "/login"}
+                replace
+              />
+            )
+          }
+        />
+
+        <Route
+          path="*"
+          element={
             <Navigate
-              to={session ? "/set-password" : "/login"}
+              to={
+                !session
+                  ? "/login"
+                  : requiresPasswordSetup
+                    ? "/set-password"
+                    : "/"
+              }
               replace
             />
-          )
-        }
-      />
-
-      <Route
-        path="/technical-training"
-        element={
-          session && !requiresPasswordSetup ? (
-            <TechnicalTraining />
-          ) : (
-            <Navigate
-              to={session ? "/set-password" : "/login"}
-              replace
-            />
-          )
-        }
-      />
-
-      <Route
-        path="/technicalfortalent"
-        element={
-          session && !requiresPasswordSetup ? (
-            <TechnicalForTalent />
-          ) : (
-            <Navigate
-              to={session ? "/set-password" : "/login"}
-              replace
-            />
-          )
-        }
-      />
-
-      <Route
-        path="*"
-        element={
-          <Navigate
-            to={
-              !session
-                ? "/login"
-                : requiresPasswordSetup
-                  ? "/set-password"
-                  : "/"
-            }
-            replace
-          />
-        }
-      />
-    </Routes>
+          }
+        />
+      </Routes>
+    </Suspense>
   );
 }
 
