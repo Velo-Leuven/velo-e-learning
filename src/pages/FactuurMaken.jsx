@@ -11,7 +11,7 @@ const FactuurMakenData = {
     {
       number: 1,
       title: "Contact aanmaken",
-      instruction:["Eerst: Contact aanmaken. Al gebeurd? ->","Factuur abonnement FPL -> [STEP:5]","Factuur herstelling -> [STEP:8]","Factuur onderdelen -> [STEP:15]"],
+      instruction:["Eerst: Contact aanmaken. Al gebeurd? ->","Factuur abonnement FPL -> [STEP:5]","Factuur herstelling -> [STEP:8]","Factuur onderdelen -> [STEP:28]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm1.jpeg`,
     },
     {
@@ -207,7 +207,50 @@ const FactuurMakenData = {
       instruction:
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm27.jpeg`,
-    }
+    },
+    {
+      number: 28,
+      title: "Zoek de klant",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm28.jpeg`,
+    },
+    {
+      number: 29,
+      title: "Ga naar de zoekbalk",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm29.jpeg`,
+    },
+    {
+      number: 30,
+      title: "Scan de barcode van de onderdelen of voer zelf de naam in (bv Catena)",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm30.jpeg`,
+    },
+    {
+      number: 31,
+      title: "Klik de hoeveelheid van de onderdelen aan (Hvhd)",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm31.jpeg`,
+    },
+    {
+      number: 32,
+      title: "Reken af zoals altijd. Factuur moet aangevinkt zijn. (Dit is normaal al zo). ",
+      instruction:
+        ".................",
+     image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm32.jpeg`,
+    },
+    {
+      number: 33,
+      title: "Druk een ontvangstbewijs af als de klant dat wil. De klant krijgt automatisch de factuur per Peppol.",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm33.jpeg`,
+    },
+    
   ],
 };
 
@@ -297,7 +340,7 @@ function FactuurMaken({
                       key={partIndex}
                       type="button"
                       onClick={() => goToStep(stepNumber)}
-                      className="text-blue-600 underline font-semibold hover:text-blue-800"
+                      className="text-blue-600 underline font-semibold hover:text-blue-800 cursor-pointer"
                     >
                       Step {stepNumber}
                     </button>
@@ -456,6 +499,37 @@ function FactuurMaken({
 
                 <source
                   src={FactuurMakenData.video}
+                  type="video/mp4"
+                />
+
+                Your browser does not support video playback.
+
+              </video>
+
+            </div>
+
+          </div>
+
+        )}
+
+
+         {currentStep === 27 && FactuurMakenData.video && (
+
+          <div className="mt-10">
+
+            <h2 className="mb-4 text-xl font-semibold text-red-600">
+              🎥 Instructional Video
+            </h2>
+
+            <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
+
+              <video
+                controls
+                className="w-full"
+              >
+
+                <source
+                  src={`${import.meta.env.BASE_URL}media/administrations/fm/fmovideo.mp4`}
                   type="video/mp4"
                 />
 

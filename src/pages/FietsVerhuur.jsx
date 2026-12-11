@@ -312,7 +312,7 @@ function FietsVerhuur({ icon, admin,
                     key={partIndex}
                     type="button"
                     onClick={() => goToStep(stepNumber)}
-                    className="text-blue-600 underline font-semibold hover:text-blue-800"
+                    className="text-blue-600 underline font-semibold hover:text-blue-800 cursor-pointer"
                   >
                     Step {stepNumber}
                   </button>
