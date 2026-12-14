@@ -154,6 +154,7 @@ const VerhuurVelokadeeData = {
           <li>Scan de UITPAS of voer het manueel in.</li>
           <li> UITPAS module moet open staan.</li>
         </ol>,
+        warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv18.jpeg`,
     },
     {
@@ -183,6 +184,7 @@ const VerhuurVelokadeeData = {
       title: "Bestaande klant (Fiets wisselen) / Ga naar Fiets - Gebruiker",
       instruction:
         ".",
+        warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv22.jpeg`,
     },
     {
@@ -239,6 +241,7 @@ const VerhuurVelokadeeData = {
       title: "Kies Bevestigen",
       instruction:
         "...",
+        
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv30.jpeg`,
     },
     {
@@ -246,6 +249,7 @@ const VerhuurVelokadeeData = {
       title: "Fiets binnenbrengen voor herstelling / Ga naar Fiets - Gebruiker",
       instruction:
         ".",
+        warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv31.jpeg`,
     },
     {
@@ -274,6 +278,7 @@ const VerhuurVelokadeeData = {
       title: "Ophalen na (herstelling / wissel) / Ga naar Fiets - Gebruiker",
       instruction:
         ".",
+        warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv35.jpeg`,
     },
     {
@@ -392,6 +397,7 @@ const VerhuurVelokadeeData = {
       title: "Fiets aanmelden voor afbraak / Ga naar Voorraad > bewerkingen > afkeuren",
       instruction:
          ".",
+         warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv51.jpeg`,
     },
     {
@@ -399,6 +405,7 @@ const VerhuurVelokadeeData = {
       title: "Kies Nieuw" ,
       instruction:
         ".",
+        
        
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv52.jpeg`,
     },

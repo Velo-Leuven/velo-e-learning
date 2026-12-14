@@ -264,8 +264,8 @@ const GroepVerhuurData = {
     {
       number: 29,
       title: "Groepsverhuur inleveren",
-      instruction:
-        ".....",
+      warning:
+         ["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/gv/gv29.jpeg`,
     },
     {
@@ -320,8 +320,8 @@ const GroepVerhuurData = {
     {
       number: 37,
       title: "Fiets beschadigd, verloren of gestolen? Klik op Groepsverhuur Inleveren knop",
-      instruction:
-        ".",
+      warning:
+        ["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/gv/gv37.jpeg`,
     },
     {
@@ -440,6 +440,7 @@ DUS: nog toe te voegen: 8 x ‘transportKT verhuur (/km)’
            
         
           </ol>,
+          warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/gv/gv51.jpeg`,
     },
     {
@@ -880,7 +881,7 @@ function GroepVerhuur({
               </p>
 
               <div className="mt-2 text-yellow-700">
-                {step.warning}
+                {renderInstruction(step.warning)}
               </div>
 
             </div>

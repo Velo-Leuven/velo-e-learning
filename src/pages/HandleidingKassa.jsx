@@ -160,8 +160,11 @@ const HandleidingData = {
       number: 18,
       title: "Foutjes / Hoe verwijder ik een product?",
       instruction:
-        "Een foute lijn kan gemakkelijk verwijderd worden door te dubbelklikken op het kruisje. ",
-        warning: "Meestal niet nodig. Anuleer eerder het order en roep het order opnieuw op -> niet zomaar aanpassingen maken in kassaorders.",
+      <ol className="list-disc pl-6">
+        <li>Een foute lijn kan gemakkelijk verwijderd worden door te dubbelklikken op het kruisje.  </li>
+        <li>Meestal niet nodig. Anuleer eerder het order en roep het order opnieuw op → niet zomaar aanpassingen maken in kassaorders.</li>
+      </ol>,
+      warning: [" Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/hk/hk18.jpeg`,
     },
     {
@@ -169,6 +172,7 @@ const HandleidingData = {
       title: "Hoe annuleer ik een volledige bestelling? ",
       instruction:
         "Ga naar Acties > Annuleer bestelling en klik op Ok om een volledige bestelling te annuleren.",
+         warning: [" Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/hk/hk19.jpeg`,
     },
     {
@@ -189,6 +193,7 @@ const HandleidingData = {
         <li>Klik op retour als het order dat je wil terugbetalen de juiste is.</li>
         <li>Vul naam in als dit op klantnaam is, of op datum als deze er niet meer is in de zoekbalk, en selecteer betaald uit het dropdown menu.</li>
       </ol>,
+       warning: [" Teurg naar  [STEP:1]"],
         
       image: `${import.meta.env.BASE_URL}/media/administrations/hk/hk21.jpeg`,
     },
@@ -197,6 +202,7 @@ const HandleidingData = {
       title: "Sessie sluiten   / Sessie sluiten zonder fouten ",
       instruction:
         ".",
+         warning: [" Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/hk/hk22.jpeg`,
     },
     {
@@ -274,6 +280,7 @@ wachtrekening te boeken:</li>
       </ol>
     </>
   ),
+   warning: [" Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/hk/hk28.jpeg`,
     },
     
@@ -282,6 +289,7 @@ wachtrekening te boeken:</li>
       title: "Rapporten kassa / Om de kassa-verrichtingen opnieuw te bekijken, ga naar Orders > Orders. ",
       instruction:
         ".",
+         warning: [" Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/hk/hk33.jpeg`,
     },
     {
@@ -615,7 +623,7 @@ function HandleidingKassa({
               </p>
 
               <div className="mt-2 text-yellow-700">
-                {step.warning}
+                {renderInstruction(step.warning)}
               </div>
 
             </div>

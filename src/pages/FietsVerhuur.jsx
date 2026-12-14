@@ -182,6 +182,7 @@ const fietsverhData = {
         title: "Klik op Offerte / Order",
         instruction:
           ".................",
+          warning:["Teurg naar  [STEP:1]"],
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh26.jpeg`,
     },
     {
@@ -561,7 +562,7 @@ function FietsVerhuur({ icon, admin,
               </p>
 
               <div className="mt-2 text-yellow-700">
-                {step.warning}
+                {renderInstruction(step.warning)}
               </div>
 
             </div>

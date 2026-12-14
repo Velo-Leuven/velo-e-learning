@@ -43,6 +43,7 @@ const FactuurMakenData = {
            
             
           </ol>,
+          warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm5.jpeg`,
     },
     {
@@ -64,6 +65,7 @@ const FactuurMakenData = {
       title: "Klik op Factuur Maken knop",
       instruction:
         ".................",
+      
       
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm8.jpeg`,
     },
@@ -213,6 +215,7 @@ const FactuurMakenData = {
       title: "Zoek de klant",
       instruction:
         ".................",
+        warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm28.jpeg`,
     },
     {
@@ -600,7 +603,7 @@ function FactuurMaken({
               </p>
 
               <div className="mt-2 text-yellow-700">
-                {step.warning}
+                {renderInstruction(step.warning)}
               </div>
 
             </div>
