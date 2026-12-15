@@ -11,7 +11,7 @@ const FactuurMakenData = {
     {
       number: 1,
       title: "Contact aanmaken",
-      instruction:["Eerst: Contact aanmaken. Al gebeurd? ->","Factuur abonnement FPL -> [STEP:5]","Factuur herstelling -> [STEP:8]","Factuur onderdelen -> [STEP:28]"],
+      instruction:["Eerst: Contact aanmaken. Al gebeurd? ->","Factuur abonnement FPL -> [STEP:5]","Factuur onderdelen -> [STEP:28]","Factuur herstelling -> [STEP:34]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm1.jpeg`,
     },
     {
@@ -253,7 +253,86 @@ const FactuurMakenData = {
         ".................",
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm33.jpeg`,
     },
-    
+    {
+      number: 34,
+      title: "Klik op Herstellingen knop",
+      instruction:
+        ".................",
+        warning:["Teurg naar  [STEP:1]"],
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm34.jpeg`,
+    },
+    {
+      number: 35,
+      title: "",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm35.jpeg`,
+    },
+    {
+      number: 36,
+      title: "Klik op Nieuw knop",
+
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm36.jpeg`,
+    },
+    {
+      number: 37,
+      title: "Vul alles in ",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm37.jpeg`,
+    },
+    {
+      number: 38,
+      title: "Neem fiets aan voor herstelling",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm38.jpeg`,
+    },
+    {
+      number: 39,
+      title: "De herstelling opzoeken- Scan de herstelfiche hier. Indien fiets direct gemaakt wordt skip naar 40",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm39.jpeg`,
+    },
+    {
+      number: 40,
+      title: "Klik op Start herstelling knop",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm40.jpeg`,
+    },
+    {
+      number: 41,
+      title: "Klik op klaar",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm41.jpeg`,
+    },
+    {
+      number: 42,
+      title: "Ga naar kassa -> klik op offerte -> Vul de naam van het bedrijf in -> Klik op betaling",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm42.jpeg`,
+    },
+    {
+      number: 43,
+      title: "Selecteer de betaalwijze -> Klant overschrijving enkel na goedkeuring boekhouding.  ",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm43.jpeg`,
+    },
+    {
+      number: 44,
+      title: "Klik op verzenden als klant extra bewijs nodig heeft, de factuur is ook automatisch via PEPPOL",
+      instruction:
+        ".................",
+      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm44.jpeg`,
+    },
+
   ],
 };
 
@@ -533,6 +612,37 @@ function FactuurMaken({
 
                 <source
                   src={`${import.meta.env.BASE_URL}media/administrations/fm/fmovideo.mp4`}
+                  type="video/mp4"
+                />
+
+                Your browser does not support video playback.
+
+              </video>
+
+            </div>
+
+          </div>
+
+        )}
+
+
+        {currentStep === 33 && FactuurMakenData.video && (
+
+          <div className="mt-10">
+
+            <h2 className="mb-4 text-xl font-semibold text-red-600">
+              🎥 Instructional Video
+            </h2>
+
+            <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
+
+              <video
+                controls
+                className="w-full"
+              >
+
+                <source
+                  src={`${import.meta.env.BASE_URL}media/administrations/fm/fmhvideo.mp4`}
                   type="video/mp4"
                 />
 
