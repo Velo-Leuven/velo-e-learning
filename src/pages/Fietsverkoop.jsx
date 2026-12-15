@@ -6,7 +6,7 @@ const fietsverkoopData = {
   name: "Fietsverkoop Particulier Afrekenen",
 
   
-   video: `${import.meta.env.BASE_URL}media/administrations/fp/video.mp4`,
+   video: `${import.meta.env.BASE_URL}media/administrations/fp/fpvideo.mp4`,
   steps: [
     {
       number: 1,
