@@ -7,7 +7,7 @@ const LateOphalingData = {
 
  
 
- video: `${import.meta.env.BASE_URL}media/administrations/fp/video.mp4`,
+ video: `${import.meta.env.BASE_URL}media/administrations/lp/lpvideo.mp4`,
 
   steps: [
     {

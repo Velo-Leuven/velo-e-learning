@@ -5,7 +5,7 @@ import Navbar from "../components/Navbar";
 const WaarborgData = {
   name: "Waarborg Teurgstorten",
 
- video: `${import.meta.env.BASE_URL}media/administrations/fp/video.mp4`,
+ video: `${import.meta.env.BASE_URL}media/administrations/wb/wbvideo.mp4`,
 
   steps: [
     {

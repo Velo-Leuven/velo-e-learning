@@ -5,7 +5,7 @@ import Navbar from "../components/Navbar";
 const VerhuurVelokadeeData = {
   name: "Verhuur VELOkadee",
 
-   video: `${import.meta.env.BASE_URL}media/administrations/fp/video.mp4`,
+   video: `${import.meta.env.BASE_URL}media/administrations/vv/vkvideo.mp4`,
 
   steps: [
     {
