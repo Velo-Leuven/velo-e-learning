@@ -16,12 +16,12 @@ function SetPassword({ onComplete }) {
     setError("");
 
     if (password.length < 8) {
-      setError("Password must contain at least 8 characters.");
+      setError("Wachtwoord moet minimaal 8 tekens bevatten.");
       return;
     }
 
     if (password !== confirmPassword) {
-      setError("Passwords do not match.");
+      setError("Wachtwoorden komen niet overeen.");
       return;
     }
 
@@ -54,17 +54,17 @@ function SetPassword({ onComplete }) {
           />
         </div>
         <h1 className="mb-2 text-center text-3xl font-bold">
-          Create Your Password
+          Maak een wachtwoord aan
         </h1>
 
         <p className="mb-8 text-center text-gray-500">
-          Set a password to access VELO E-Learning.
+          Stel een wachtwoord in om toegang te krijgen tot VELO E-Learning.
         </p>
 
         <form onSubmit={handleSubmit} className="space-y-5">
           <input
             type="password"
-            placeholder="New password"
+            placeholder="Nieuw wachtwoord"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             required
@@ -73,7 +73,7 @@ function SetPassword({ onComplete }) {
 
           <input
             type="password"
-            placeholder="Confirm password"
+            placeholder="Wachtwoord bevestigen"
             value={confirmPassword}
             onChange={(e) => setConfirmPassword(e.target.value)}
             required
@@ -89,7 +89,7 @@ function SetPassword({ onComplete }) {
             disabled={loading}
             className="w-full rounded-lg bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700 disabled:opacity-50"
           >
-            {loading ? "Saving..." : "Set Password"}
+            {loading ? "Aan het opslaan..." : "Opslaan"}
           </button>
         </form>
       </div>
