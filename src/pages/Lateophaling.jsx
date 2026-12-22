@@ -13,8 +13,7 @@ const LateOphalingData = {
     {
       number: 1,
       title: "klik op Herstellingen",
-      instruction:
-        ".......................",
+     
         
         
       image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp1.jpeg`,
@@ -23,39 +22,35 @@ const LateOphalingData = {
     {
       number: 2,
       title: "Klik op  'Herstelling Veiling' tab",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp2.jpeg`,
     },
 
     {
       number: 3,
       title: "Scan de barcode",
-      instruction:
-        ".................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp3.jpeg`,
     },
 
     {
       number: 4,
       title: "Klik op Info",
-      instruction:
-        "....................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp4.jpeg`,
     },
 
     {
       number: 5,
       title: "Klik op $ icon",
-      instruction:
-      ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp5.jpeg`,
     },
 
     {
       number: 6,
       title: "Klik op producten toevoegen",
-      instruction:"",
+      
         image:  `${import.meta.env.BASE_URL}/media/administrations/lp/lp6.jpeg`,
     },
     
@@ -63,24 +58,21 @@ const LateOphalingData = {
         number: 7,
         title: "Klik op Acties knop",
         
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp10.jpeg`,
     },
     {
         number: 8,
         title: "Klik op Offerte / Order knop",
         
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp11.jpeg`,
     },
     {
         number: 9,
         title: "Zoek de naam van de klant",
         
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp12.jpeg`,
     },
     {
@@ -98,48 +90,42 @@ const LateOphalingData = {
         number: 11,
         title: "Klik op Reken de order af",
         
-        instruction:
-          ".................",
+        
         image:  `${import.meta.env.BASE_URL}/media/administrations/lp/lp14.jpeg`,
     },
     {
         number: 12,
         title: "Klik op Betaling knop",
         
-        instruction:
-          ".................",
+       
         image:  `${import.meta.env.BASE_URL}/media/administrations/lp/lp15.jpeg`,
     },
     {
         number: 13,
         title: "Klik op Bevestigen knop",
         
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp16.jpeg`,
     },
     {
         number: 14,
         title: "Ontvangsbewijs wordt getoond",
         
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp17.jpeg`,
     },
     {
         number: 15,
         title: "Klik op Backend knop",
         
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp18.jpeg`,
     },
     {
         number: 16,
         title: "Klik op Kassa knop",
         
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/lp/lp19.jpeg`,
     }
    
@@ -216,7 +202,7 @@ function LateOphaling({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
         <div className="flex items-center gap-2 text-sm text-gray-500">
 
@@ -311,9 +297,7 @@ function LateOphaling({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
         {currentStep === 0 && LateOphalingData.video && (
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+           
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -326,7 +310,7 @@ function LateOphaling({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+               uw browser ondersteunt de video tag niet.
               </video>
 
             </div>
@@ -370,7 +354,7 @@ function LateOphaling({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -384,7 +368,7 @@ function LateOphaling({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -414,7 +398,7 @@ function LateOphaling({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
               disabled:opacity-40
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === LateOphalingData.steps.length - 1 ? (
@@ -431,7 +415,7 @@ function LateOphaling({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
                 hover:bg-gray-700
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -448,7 +432,7 @@ function LateOphaling({ icon, admin, onBack ,onHomeClick,onAdministrationClick,o
                 hover:bg-gray-700
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

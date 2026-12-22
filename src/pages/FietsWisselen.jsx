@@ -13,8 +13,7 @@ const fietswisselenData = {
     {
       number: 1,
       title: "Fiets inleveren zoals gewoonlijk",
-      instruction:
-        ".......................",
+      
         
       image: `${import.meta.env.BASE_URL}/media/administrations/fw/fw1.jpeg`,
     },
@@ -22,16 +21,14 @@ const fietswisselenData = {
     {
       number: 2,
       title: "Open bestaande abonnement",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fw/fw2.jpeg`,
     },
 
     {
       number: 3,
       title: "Voeg extra orderregel van hetzelfde type fiets als de oorspronkelijke type fiets toe met hoeveelheid -1",
-      instruction:
-        ".................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/fw/fw3.jpeg`,
     },
 
@@ -74,7 +71,7 @@ const fietswisselenData = {
     {
       number: 6,
       title: "Maak nieuw verhuurorder voor de nieuwe fiets (Velo7/LeV)",
-      instruction: "....................",
+      
    
 
       image: `${import.meta.env.BASE_URL}/media/administrations/fw/fw6.jpeg`,
@@ -83,8 +80,7 @@ const fietswisselenData = {
     {
       number: 7,
       title: "Maak nieuw abonnement voor de nieuwe fiets (Velo7/LeV) met dezelfde start- en einddatum als het oude abonnement.",
-      instruction:
-        ".................",
+     
         image: `${import.meta.env.BASE_URL}/media/administrations/fw/fw7.jpeg`,
     },
     {
@@ -189,7 +185,7 @@ function FietsWisselen({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
 
         <div className="flex items-center gap-2 text-sm text-gray-500">
@@ -285,9 +281,7 @@ function FietsWisselen({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
         {currentStep === 0 && fietswisselenData.video && (
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+           
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -300,7 +294,7 @@ function FietsWisselen({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+                uw browser ondersteunt geen video tag.
               </video>
 
             </div>
@@ -344,7 +338,7 @@ function FietsWisselen({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -358,7 +352,7 @@ function FietsWisselen({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <div className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </div>
 
               <div className="mt-2 text-yellow-700">
@@ -388,7 +382,7 @@ function FietsWisselen({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
               disabled:opacity-40
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === fietswisselenData.steps.length - 1 ? (
@@ -405,7 +399,7 @@ function FietsWisselen({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
                 hover:bg-gray-700
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -422,7 +416,7 @@ function FietsWisselen({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
                 hover:bg-gray-700
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

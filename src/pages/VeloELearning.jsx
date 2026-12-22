@@ -8,7 +8,7 @@ import TechnicalForTalent from "./TechnicalForTalent";
 const ServiceTypes = [
   {
     id: 1,
-    name: "Administration",
+    name: "Administratie",
     icon: "📝",
   },
   {
@@ -44,7 +44,7 @@ function VeloELearning() {
   // Go to Administration
   const handleAdministration = () => {
     const administration = ServiceTypes.find(
-      (service) => service.name === "Administration"
+      (service) => service.name === "Administratie"
     );
 
     setSelectedService(administration);
@@ -99,7 +99,7 @@ function VeloELearning() {
   // Show Administration
   if (
     selectedService &&
-    selectedService.name === "Administration"
+    selectedService.name === "Administratie"
   ) {
     return (
       <Administration

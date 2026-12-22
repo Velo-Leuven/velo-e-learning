@@ -461,7 +461,7 @@ const filteredAdminTypes =
             cursor-pointer
           "
         >
-          ← Back to E-Learning
+          ← Terug naar E-Learning
         </button>
 
         {/* Header */}

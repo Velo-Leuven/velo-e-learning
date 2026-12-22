@@ -17,19 +17,19 @@ const FactuurMakenData = {
     {
       number: 2,
       title: "Klik op nieuw",
-      instruction:"",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm2.jpeg`,
     },
     {
       number: 3,
       title: "Klik op bedrijf",
-      instruction:"",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm3.jpeg`,
     },
     {
       number: 4,
       title: "Vul alles in en klik op het wolkje",
-      instruction:"",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm4.jpeg`,
     },
     {
@@ -49,22 +49,19 @@ const FactuurMakenData = {
     {
       number: 6,
       title: "Naam van de klant invullen",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm6.jpeg`,
     },
     {
       number: 7,
       title: "Klik op het abonnement van de klant",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm7.jpeg`,
     },
     {
       number: 8,
       title: "Klik op Factuur Maken knop",
-      instruction:
-        ".................",
+      
       
       
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm8.jpeg`,
@@ -73,40 +70,35 @@ const FactuurMakenData = {
     {
       number: 9,
       title: "Klik op Concept Maken knop",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm9.jpeg`,
     },
 
     {
       number: 10,
       title: "Klik op Overig Info knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm10.jpeg`,
     },
 
     {
       number: 11,
       title: "Geef de Klantenreferentie",
-      instruction:
-        "....................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm11.jpeg`,
     },
 
     {
       number: 12,
       title: "Klik op Bevestigen knop",
-      instruction:
-        ".............",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm12.jpeg`,
     },
 
     {
       number: 13,
       title: "Klik op Verzenden knop",
-      instruction:
-        ".................",
+     
         
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm13.jpeg`,
     },
@@ -114,222 +106,191 @@ const FactuurMakenData = {
     {
       number: 14,
       title: "Klik op Verzenden knop",
-      instruction:
-        ".................",
+    
        
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm14.jpeg`,
     },
     {
       number: 15,
       title: "Klik op Kassa knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm15.jpeg`,
     },
     {
       number: 16,
       title: "Klik op Verkoop Hervatten knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm16.jpeg`,
     },
     {
       number: 17,
       title: "Klik op Acties knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm17.jpeg`,
     },
     {
       number: 18,
       title: "Klik op Offerte/Order knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm18.jpeg`,
     },
     {
       number: 19,
       title: "Zoek de naam van de klant",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm19.jpeg`,
     },
     {
       number: 20,
       title: "Klik op Klant info knop",
-      instruction:
-        ".................",
+    
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm20.jpeg`,
     },
     {
       number: 21,
       title: "Klik op Reken de order af",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm21.jpeg`,
     },
     {
       number: 22,
       title: "Klik op Acties knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm22.jpeg`,
     },
     {
       number: 23,
       title: "Klik op Klantnotitie knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm23.jpeg`,
     },
     {
       number: 24,
       title: "Klik op Toepassen knop",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm24.jpeg`,
     },
     {
       number: 25,
       title: "Klik op Betaling knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm25.jpeg`,
     },
     {
       number: 26,
       title: "Kies de Betaalmethode en klik op Bevestigen knop",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm26.jpeg`,
     },
     {
       number: 27,
       title: "Factuur is aangemaakt",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm27.jpeg`,
     },
     {
       number: 28,
       title: "Zoek de klant",
-      instruction:
-        ".................",
+      
         warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm28.jpeg`,
     },
     {
       number: 29,
       title: "Ga naar de zoekbalk",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm29.jpeg`,
     },
     {
       number: 30,
       title: "Scan de barcode van de onderdelen of voer zelf de naam in (bv Catena)",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm30.jpeg`,
     },
     {
       number: 31,
       title: "Klik de hoeveelheid van de onderdelen aan (Hvhd)",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm31.jpeg`,
     },
     {
       number: 32,
       title: "Reken af zoals altijd. Factuur moet aangevinkt zijn. (Dit is normaal al zo). ",
-      instruction:
-        ".................",
+     
      image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm32.jpeg`,
     },
     {
       number: 33,
       title: "Druk een ontvangstbewijs af als de klant dat wil. De klant krijgt automatisch de factuur per Peppol.",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm33.jpeg`,
     },
     {
       number: 34,
       title: "Klik op Herstellingen knop",
-      instruction:
-        ".................",
+     
         warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm34.jpeg`,
     },
     {
       number: 35,
       title: "",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm35.jpeg`,
     },
     {
       number: 36,
       title: "Klik op Nieuw knop",
 
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm36.jpeg`,
     },
     {
       number: 37,
       title: "Vul alles in ",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm37.jpeg`,
     },
     {
       number: 38,
       title: "Neem fiets aan voor herstelling",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm38.jpeg`,
     },
     {
       number: 39,
       title: "De herstelling opzoeken- Scan de herstelfiche hier. Indien fiets direct gemaakt wordt skip naar 40",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm39.jpeg`,
     },
     {
       number: 40,
       title: "Klik op Start herstelling knop",
-      instruction:
-        ".................",
+    
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm40.jpeg`,
     },
     {
       number: 41,
       title: "Klik op klaar",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm41.jpeg`,
     },
     {
       number: 42,
       title: "Ga naar kassa -> klik op offerte -> Vul de naam van het bedrijf in -> Klik op betaling",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm42.jpeg`,
     },
     {
       number: 43,
       title: "Selecteer de betaalwijze -> Klant overschrijving enkel na goedkeuring boekhouding.  ",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm43.jpeg`,
     },
     {
       number: 44,
       title: "Klik op verzenden als klant extra bewijs nodig heeft, de factuur is ook automatisch via PEPPOL",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fm/fm44.jpeg`,
     },
 
@@ -401,7 +362,7 @@ function FactuurMaken({
       : [instruction];
   
     return (
-      <ul className="list-disc pl-6 space-y-2">
+      <ul className="list-none pl-6 space-y-2">
         {instructions.map((item, index) => {
           if (typeof item !== "string") {
             return <li key={index}>{item}</li>;
@@ -468,7 +429,7 @@ function FactuurMaken({
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700 cursor-pointer"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
 
       <div className="flex items-center gap-2 text-sm text-gray-500">
@@ -568,9 +529,7 @@ function FactuurMaken({
 
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+            
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -584,7 +543,7 @@ function FactuurMaken({
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+                uw browser ondersteunt geen video afspelen.
 
               </video>
 
@@ -599,9 +558,7 @@ function FactuurMaken({
 
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+           
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -615,7 +572,7 @@ function FactuurMaken({
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+                uw browser ondersteunt geen video afspelen.
 
               </video>
 
@@ -630,9 +587,7 @@ function FactuurMaken({
 
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+            
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -646,7 +601,7 @@ function FactuurMaken({
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+                uw browser ondersteunt geen video afspelen.
 
               </video>
 
@@ -693,7 +648,7 @@ function FactuurMaken({
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -709,7 +664,7 @@ function FactuurMaken({
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -742,7 +697,7 @@ function FactuurMaken({
               cursor-pointer
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === FactuurMakenData.steps.length - 1 ? (
@@ -760,7 +715,7 @@ function FactuurMaken({
                 cursor-pointer
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -778,7 +733,7 @@ function FactuurMaken({
                 cursor-pointer
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

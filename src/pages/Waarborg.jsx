@@ -49,8 +49,7 @@ const WaarborgData = {
     {
       number: 4,
       title: "Klik op abonnementen ",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/wb/wb4.jpeg`,
     },
     {
@@ -72,15 +71,13 @@ const WaarborgData = {
     {
       number: 6,
       title: "Kies de reden van de terugbetaling",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/wb/wb6.jpeg`,
     },
     {
       number: 7,
       title: "Rekeningnummer van de klant invullen",
-      instruction:
-        "...........",
+     
          warning: <ol className="list-decimal pl-6"> <h1 className="font-bold"></h1>
             <li>Kijk naar einddatum, is deze persoon op tijd? (optijd= binnen 14 dagen na einddatum)  → afsluiten</li>
             <li>Afsluiten: waarborg terug op twee manieren
@@ -145,8 +142,7 @@ const WaarborgData = {
     {
       number: 11,
       title: "Klik op Acties knop",
-      instruction:
-        ".................",
+      
         
       image: `${import.meta.env.BASE_URL}/media/administrations/wb/wb11.jpeg`,
     },
@@ -154,8 +150,7 @@ const WaarborgData = {
     {
       number: 12,
       title: "Klik op Waarborg Terugbetaling knop",
-      instruction:
-        ".................",
+     
         warning: <ol className="list-decimal pl-6"> <h1 className="font-bold">Contrroleer:</h1>
             <li>Controleer ALTIJD of de klant nog openstaande orders heerft onder de knop <h1 className="font-bold">'Offer/Order'.</h1></li>
             <li>Als er schade aan de fiets was, heeft de technieker een schadeorder aangemaakt dat hier afgerekend moet worden. Dit bedrag wordt dan automatisch afgetrokken van de waarborg.</li>
@@ -167,15 +162,13 @@ const WaarborgData = {
     {
       number: 13,
       title: "Klik op Betaling knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/wb/wb13.jpeg`,
     },
     {
       number: 14,
       title: "Kies de Betaalmethode en klik op Bevestigen knop",
-      instruction:
-        "....",
+     
         warning: "Via Cash ook mogelijk",
       image: `${import.meta.env.BASE_URL}/media/administrations/wb/wb14.jpeg`,
     }
@@ -265,7 +258,7 @@ function Waarborg({
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700 cursor-pointer"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
 
         <div className="flex items-center gap-2 text-sm text-gray-500">
@@ -366,9 +359,7 @@ function Waarborg({
 
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+          
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -382,7 +373,7 @@ function Waarborg({
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+               uw browser ondersteunt de video tag.
 
               </video>
 
@@ -429,7 +420,7 @@ function Waarborg({
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+               {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -445,7 +436,7 @@ function Waarborg({
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -478,7 +469,7 @@ function Waarborg({
               cursor-pointer
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === WaarborgData.steps.length - 1 ? (
@@ -496,7 +487,7 @@ function Waarborg({
                 cursor-pointer
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -514,7 +505,7 @@ function Waarborg({
                 cursor-pointer
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

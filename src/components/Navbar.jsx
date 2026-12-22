@@ -69,7 +69,7 @@ function Navbar({
               onClick={onAdministrationClick}
               className={navClass("Administration")}
             >
-              Administration
+              Administratie
             </button>
 
             <button
@@ -91,7 +91,7 @@ function Navbar({
               onClick={handleLogout}
               className="rounded-lg bg-red-600 px-4 py-2 text-white transition hover:bg-red-700 cursor-pointer"
             >
-              Logout
+              Uitloggen
             </button>
 
           </div>
@@ -125,7 +125,7 @@ function Navbar({
               onClick={() => handleNavigation(onAdministrationClick)}
               className={navClass("Administration")}
             >
-              Administration
+              Administratie
             </button>
 
             <button
@@ -150,7 +150,7 @@ function Navbar({
               }}
               className="w-full rounded-lg bg-red-600 px-4 py-2 text-white text-center transition hover:bg-red-700 cursor-pointer"
             >
-              Logout
+              Uitloggen
             </button>
 
           </div>

@@ -97,24 +97,21 @@ instruction: (
     {
       number: 2,
       title: "Info invullen",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/gf/gf2.jpeg`,
     },
 
     {
       number: 3,
       title: "Klik op orderreferentie",
-      instruction:
-        ".................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/gf/gf3.jpeg`,
     },
 
     {
       number: 4,
       title: "Klik op Rapporteer Diefstal knop",
-      instruction:
-        "....................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/gf/gf4.jpeg`,
     },
 
@@ -136,8 +133,7 @@ instruction: (
     {
       number: 6,
       title: "Kies de juiste procedure",
-      instruction:
-        ".................",
+     
         image: `${import.meta.env.BASE_URL}/media/administrations/gf/gf6.jpeg`,
     },
     {
@@ -145,8 +141,7 @@ instruction: (
         title: "Afrekening van de klant",
         warning:
         "Bij het afrekenen in de kassa moet je alleen de waarborg van de nieuwe fiets opnieuw aanrekenen.",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/gf/gf7.jpeg`,
     }
    
@@ -223,7 +218,7 @@ function GestolenFiets({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
           <div className="flex items-center gap-2 text-sm text-gray-500">
 
@@ -318,9 +313,7 @@ function GestolenFiets({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
         {currentStep === 0 && gestolenfietsData.video && (
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+         
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -333,7 +326,7 @@ function GestolenFiets({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+               uw browser ondersteunt de video tag.
               </video>
 
             </div>
@@ -377,7 +370,7 @@ function GestolenFiets({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+                {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -391,7 +384,7 @@ function GestolenFiets({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -421,7 +414,7 @@ function GestolenFiets({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
               disabled:opacity-40
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === gestolenfietsData.steps.length - 1 ? (
@@ -438,7 +431,7 @@ function GestolenFiets({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
                 hover:bg-gray-700
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -455,7 +448,7 @@ function GestolenFiets({ icon, admin, onBack ,onHomeClick,onAdministrationClick,
                 hover:bg-gray-700
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

@@ -22,32 +22,28 @@ const fietsverhData = {
     {
       number: 2,
       title: "Klik op Nieuw knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh2.jpeg`,
     },
 
     {
       number: 3,
       title: "Klant info invullen",
-      instruction:
-        ".................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh3.jpeg`,
     },
 
     {
       number: 4,
       title: "Klik op Bevestigen knop",
-      instruction:
-        "....................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh4.jpeg`,
     },
 
     {
       number: 5,
       title: "Klik op Ophalen knop",
-      instruction:
-        ".............",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh5.jpeg`,
     },
 
@@ -79,109 +75,94 @@ const fietsverhData = {
     {
         number: 7,
         title: "Klik op Klantnaam",
-        instruction:
-          ".................",
+       
         image:  `${import.meta.env.BASE_URL}/media/administrations/fh/fh7.jpg`,
     },
     {
         number: 8,
         title: "Klik op Abonnementen",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh8.jpg`,
     },
     {
         number: 9,
         title: "Klik op Nieuw knop",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh9.jpg`,
     },
     {
         number: 10,
         title: "Info invullen",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh10.jpeg`,
     },
     {
         number: 11,
         title: "Offertesjabloon gekozen",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh11.jpeg`,
     },
     {
         number: 12,
         title: "Klik op Regel toevoegen",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh12.jpeg`,
     },
     {
         number: 13,
         title: "Ophalen Fiets volgende factuurdatum (morgen)",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh13.jpeg`,
     },
     
     {
         number: 14,
         title: "Kies de Universiteit / Hogeschool....",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh15.jpeg`,
     },
     {
         number: 15,
         title: "Studentnummer invullen",
-        instruction:
-          ".................",
+        
           warning:"Voor KUL R-nummer en niet U-nummer (U-nummer is personeel -> enkel 2dehandfiets). Geen R-nummer-> 2dehandfiets",
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh16.jpeg`,
     },
     {
         number: 16,
         title: "Huurtermijn Kiezen",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh17.jpeg`,
     },
     {
         number: 17,
         title: "Klik op Digitaal Handtekenen",
-        instruction:
-          ".................",
+       
         image:  `${import.meta.env.BASE_URL}/media/administrations/fh/fh18.jpeg`,
     },
     {
         number: 18,
         title: "Klik op Accept & Sign knop",
-        instruction:
-          ".................",
+        
         image:  `${import.meta.env.BASE_URL}/media/administrations/fh/fh19.jpeg`,
     },
     {
         number: 19,
         title: "Klik op Accept & Sign knop",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh20.jpeg`,
     },
     
     {
         number: 20,
         title: "Klik op Acties knop",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh25.jpeg`,
     },
     {
         number: 21,
         title: "Klik op Offerte / Order",
-        instruction:
-          ".................",
+        
           warning:["Teurg naar  [STEP:1]"],
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh26.jpeg`,
     },
@@ -202,15 +183,13 @@ const fietsverhData = {
     {
         number: 24,
         title: "Klik op Reken de order af",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh29.jpeg`,
     },
     {
         number: 25,
         title: "Klik op Betaling knop",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh30.jpeg`,
     },
     {
@@ -223,8 +202,7 @@ const fietsverhData = {
     {
         number: 27,
         title: "Nieuw Order klikken voor het volgende",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fh/fh32.jpeg`,
     },
     
@@ -292,7 +270,7 @@ function FietsVerhuur({ icon, admin,
     : [instruction];
 
   return (
-    <ul className="list-disc pl-6 space-y-2">
+    <ul className="list-none pl-6 space-y-2">
       {instructions.map((item, index) => {
         if (typeof item !== "string") {
           return <li key={index}>{item}</li>;
@@ -356,7 +334,7 @@ function FietsVerhuur({ icon, admin,
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700 cursor-pointer"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
 
 
@@ -458,9 +436,7 @@ function FietsVerhuur({ icon, admin,
         {currentStep === 0 && fietsverhData.video && (
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+          
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -473,7 +449,7 @@ function FietsVerhuur({ icon, admin,
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+                uw browser ondersteunt de video tag niet.
               </video>
 
             </div>
@@ -485,9 +461,7 @@ function FietsVerhuur({ icon, admin,
          {currentStep === 20 && fietsverhData.video && (
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+            
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -500,7 +474,7 @@ function FietsVerhuur({ icon, admin,
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+                uw browser ondersteunt de video tag niet.
               </video>
 
             </div>
@@ -544,7 +518,7 @@ function FietsVerhuur({ icon, admin,
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -558,7 +532,7 @@ function FietsVerhuur({ icon, admin,
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -589,7 +563,7 @@ function FietsVerhuur({ icon, admin,
               cursor-pointer
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === fietsverhData.steps.length - 1 ? (
@@ -607,7 +581,7 @@ function FietsVerhuur({ icon, admin,
                 cursor-pointer
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -625,7 +599,7 @@ function FietsVerhuur({ icon, admin,
                 cursor-pointer
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}
