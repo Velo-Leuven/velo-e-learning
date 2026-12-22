@@ -47,7 +47,7 @@ function Login() {
         </h1>
 
         <p className="mb-8 text-center text-gray-500">
-          Please log in to continue
+           Login om de VELO E-Learning platform te openen.
         </p>
 
         <form onSubmit={handleLogin} className="space-y-5">
@@ -61,7 +61,7 @@ function Login() {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="Enter your email"
+              placeholder="Voer je email in"
               required
               className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-blue-500"
             />
@@ -69,14 +69,14 @@ function Login() {
 
           <div>
             <label className="mb-2 block font-medium text-gray-700">
-              Password
+              Wachtwoord
             </label>
 
             <input
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              placeholder="Enter your password"
+              placeholder="Voer je wachtwoord in"
               required
               className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-blue-500"
             />
@@ -91,7 +91,7 @@ function Login() {
             disabled={loading}
             className="w-full rounded-lg bg-blue-600 py-3 font-semibold text-white transition hover:bg-blue-700 disabled:opacity-50"
           >
-            {loading ? "Logging in..." : "Login"}
+            {loading ? "Aanmelden..." : "Aanmelden"}
           </button>
 
         </form>

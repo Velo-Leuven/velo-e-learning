@@ -5,7 +5,7 @@ import Navbar from "../components/Navbar";
 const HandleidingData = {
   name: "Handleiding Kassa",
 
-   video: `${import.meta.env.BASE_URL}media/administrations/fp/video.mp4`,
+   video: `${import.meta.env.BASE_URL}media/administrations/hk/hkvideo.mp4`,
 
   steps: [
     {
