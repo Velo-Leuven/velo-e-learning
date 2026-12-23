@@ -13,8 +13,7 @@ video: `${import.meta.env.BASE_URL}media/administrations/op/opvideo.mp4`,
     {
       number: 1,
       title: "Ga naar fietsgebruiker",
-      instruction:
-        ".......................",
+     
         
         
       image: `${import.meta.env.BASE_URL}/media/administrations/op/op1.jpeg`,
@@ -23,56 +22,49 @@ video: `${import.meta.env.BASE_URL}media/administrations/op/opvideo.mp4`,
     {
       number: 2,
       title: "Scan de fiets of voer het nummer in in de zoekbalk. ",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/op/op2.jpeg`,
     },
 
     {
       number: 3,
       title: "Klik op het order zelf",
-      instruction:
-        ".................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/op/op3.jpeg`,
     },
 
     {
       number: 4,
       title: "Klik op bevestigen",
-      instruction:
-        "....................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/op/op4.jpeg`,
     },
 
     {
       number: 5,
       title: "Klik op ophalen",
-      instruction:
-      ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/op/op5.jpeg`,
     },
 
     {
       number: 6,
       title: "Klik op de naam van de huurder",
-      instruction:
-       " ................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/op/op6.jpeg`,
     },
     {
         number: 7,
         title: "Klik op abonnementen ",
         
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/op/op7.jpeg`,
     },
     {
         number: 8,
         title: "Klik op het juiste abonnement (als je fout bent kan je altijd terug of op de pijltjes duwen)",
         
-        instruction:
-          "...",
+        
          
         image: `${import.meta.env.BASE_URL}/media/administrations/op/op8.jpeg`,
     },
@@ -80,30 +72,26 @@ video: `${import.meta.env.BASE_URL}media/administrations/op/opvideo.mp4`,
         number: 9,
         title: "Kijk of het abonnement nog geldig is, hier is dit zo dus OK, verleng anders. ",
         
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/op/op9.jpeg`,
     },
     {
         number: 10,
         title: "Ga naar tabblad kassa, en klik Acties - orders-offertes",
         
-        instruction:
-          ".................",
+        
         image:  `${import.meta.env.BASE_URL}/media/administrations/op/op10.jpeg`,
     },
     {
         number: 11,
         title: "Check of de klant iets moet betalen. Dit is vaak €1 (vervangfiets) of een sleutel €7 of €15. Als je verlengd hebt komt dit hier ook.",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/op/op11.jpeg`,
     },
     {
         number: 12,
         title: "Reken af zoals altijd (als dat al moet)",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/op/op12.jpeg`,
     },
    
@@ -180,7 +168,7 @@ useEffect(() => {
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
          <div className="flex items-center gap-2 text-sm text-gray-500">
 
@@ -275,10 +263,7 @@ useEffect(() => {
         {currentStep === 0 && OphalingFietsHerstellingData.video && (
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
-
+            
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
               <video
@@ -290,7 +275,7 @@ useEffect(() => {
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+               Uw browser ondersteunt geen video-element.
               </video>
 
             </div>
@@ -334,7 +319,7 @@ useEffect(() => {
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -348,7 +333,7 @@ useEffect(() => {
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -378,7 +363,7 @@ useEffect(() => {
               disabled:opacity-40
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === OphalingFietsHerstellingData.steps.length - 1 ? (
@@ -395,7 +380,7 @@ useEffect(() => {
                 hover:bg-gray-700
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -412,7 +397,7 @@ useEffect(() => {
                 hover:bg-gray-700
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

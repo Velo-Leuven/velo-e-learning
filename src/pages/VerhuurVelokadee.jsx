@@ -25,22 +25,19 @@ const VerhuurVelokadeeData = {
     {
       number: 2,
       title: "klik op Nieuw knop",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv2.jpeg`,
     },
     {
       number: 3,
       title: "Vul alle gegevens in van de ouder (rood = verplichte velden)",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv3.jpeg`,
     },
     {
       number: 4,
       title: "Kies Toevoegen om de gegevens van het kind of de kinderen aan te vullen",
-      instruction: "................."   
-          ,
+    
       
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv4.jpeg`,
     },
@@ -48,8 +45,7 @@ const VerhuurVelokadeeData = {
     {
       number: 5,
       title: "Vul de naam en geboortedatum van het kind in en kies Opslaan & Sluiten (de geboortedatum is ook de code van het slot, op deze manier kunnen we de code terugvinden als de klant de code niet meer kent). ",
-      instruction:
-        ".................",
+      
         
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv5.jpeg`,
     },
@@ -57,31 +53,28 @@ const VerhuurVelokadeeData = {
     {
       number: 6,
       title: "Opslaan gaat automatisch door linksboven terug te gaan naar Contacten",
-      instruction:
-        ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv6.jpeg`,
     },
 
     {
       number: 7,
       title: "Fiets koppelen aan kind / Ga naar Fiets - Gebruiker",
-      instruction:
-        "....................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv7.jpeg`,
     },
 
     {
       number: 8,
       title: "Kies Nieuw",
-      instruction: ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv8.jpeg`,
     },
 
     {
       number: 9,
       title: "Geef het kind in als Gebruiker (een kind is gekoppeld aan zijn ouder en wordt daarom weergegeven als Naam ouder, naam kind)",
-      instruction:
-        ".................",
+     
         
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv9.jpeg`,
     },
@@ -89,59 +82,51 @@ const VerhuurVelokadeeData = {
     {
       number: 10,
       title: "Voeg een fiets toe via Toevoegen via Serienummer",
-      instruction:
-        ".................",
+      
        
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv10.jpeg`,
     },
     {
       number: 11,
       title: " Klik op Bevestigen",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv11.jpeg`,
     },
     {
       number: 12,
       title: "Klik vervolgens op Ophalen - je ziet de fiets staan – en klik op Bevestigen",
-      instruction:
-        ".................",
+    
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv12.jpeg`,
     },
     {
       number: 13,
       title: "Abonnement koppelen aan ouder / Ga je naar Abonnementen",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv13.jpeg`,
     },
     {
       number: 14,
       title: "Klik op Nieuw",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv14.jpeg`,
     },
     {
       number: 15,
       title: "Geef de ouder in als Klant (het is de ouder die het contract tekent, niet het kind)",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv15.jpeg`,
     },
     {
       number: 16,
       title: "Kies voor Velokadee bij Offertesjabloon",
-      instruction:
-        ".................",
+     
         
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv16.jpeg`,
     },
     {
       number: 17,
       title: "Onder Orderreferentie, klik op Regel toevoegen ",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv17.jpeg`,
     },
     {
@@ -160,168 +145,145 @@ const VerhuurVelokadeeData = {
     {
       number: 19,
       title: "Als het kansentarief van toepassing is, geef dan 80% korting via Korting",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv19.jpeg`,
     },
     {
       number: 20,
       title: "Klik vervolgens op Digitaal handtekenen",
-      instruction:
-        ".................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv20.jpeg`,
     },
     {
       number: 21,
       title: "Klik op Accepteer en Teken, de klant kan nu op het ander scherm tekenen",
-      instruction:
-        ".................",
+     
         
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv21.jpeg`,
     },
     {
       number: 22,
       title: "Bestaande klant (Fiets wisselen) / Ga naar Fiets - Gebruiker",
-      instruction:
-        ".",
+     
         warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv22.jpeg`,
     },
     {
       number: 23,
       title: "Scan het fietsnummer in de zoekbalk en open het verhuurorder door erop te klikken",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv23.jpeg`,
     },
     {
       number: 24,
       title: "Kies hier Fietswissel",
-      instruction:
-        ".................",
+     
       image:  `${import.meta.env.BASE_URL}/media/administrations/vv/vv24.jpeg`,
     },
     {
       number: 25,
       title: "Kies Regel toevoegen",
-      instruction:
-        ".................",
+     
       image:  `${import.meta.env.BASE_URL}/media/administrations/vv/vv25.jpeg`,
     },
     {
       number: 26,
       title: "Scan de barcode van de nieuwe fiets",
-      instruction:
-        ".................",
+     
       image:  `${import.meta.env.BASE_URL}/media/administrations/vv/vv26.jpeg`,
     },
     {
       number: 27,
       title: "Als er geen schade is aan de fiets, kies Bevestigen zonder herstelling.",
-      instruction:
-        ".................",
+     
       image:  `${import.meta.env.BASE_URL}/media/administrations/vv/vv27.jpeg`,
     },
     {
       number: 28,
       title: "Als de fiets beschadigd is, kies dan Bevestigen met herstelling.",
-      instruction:
-        ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv28.jpeg`,
     },
     {
       number: 29,
       title: "Bij Product toevoegen, scan de barcode uit de map met alle herstellingen die nodig zijn.",
-      instruction:
-        ".....",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv29.jpeg`,
     },
     {
       number: 30,
       title: "Kies Bevestigen",
-      instruction:
-        "...",
+    
         
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv30.jpeg`,
     },
     {
       number: 31,
       title: "Fiets binnenbrengen voor herstelling / Ga naar Fiets - Gebruiker",
-      instruction:
-        ".",
+      
         warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv31.jpeg`,
     },
     {
       number: 32,
       title: "Scan het fietsnummer in de zoekbalk en open het verhuurorder door erop te klikken",
-      instruction:
-        ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv32.jpeg`,
     },
     {
       number: 33,
       title: "Kies Herstelling",
-      instruction:
-        ".",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv33.jpeg`,
     },
     {
       number: 34,
       title: "Bevestig herstelling",
-      instruction:
-        ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv34.jpeg`,
     },
     {
       number: 35,
       title: "Ophalen na (herstelling / wissel) / Ga naar Fiets - Gebruiker",
-      instruction:
-        ".",
+     
         warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv35.jpeg`,
     },
     {
       number: 36,
       title: "Scan het fietsnummer in de zoekbalk en open het verhuurorder door erop te klikken",
-      instruction:
-        ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv36.jpeg`,
     },
     {
       number: 37,
       title: "Klik op Bevestigen / Ophalen en Bevestigen",
-      instruction:
-        ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv37.jpeg`,
     },
     {
       number: 38,
       title: "Check of de verhuurstatus is veranderd in Opgehaald.",
-      instruction:
-        ".",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv38.jpeg`,
     },
     {
       number: 39,
       title: "Check ook de einddatum van het abonnement. Indien je merkt dat deze binnenkort verloopt of reeds is verlopen, verleng dan het contract (zie Abonnement verlengen 🡪 ).",
-      instruction:
-        ".",
+      
         warning: "Klanten mogen geen Velokadee hebben als het kind 14j wordt tijdens de huur. Of als ze al 13 zijn. Niet zeker? Vraag identiteitskaart of UITPAS van het kind.",
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv39.jpeg`,
     },
     {
       number: 40,
       title: "Abonnement verlengen / Ga naar Fiets - Gebruiker",
-      instruction:
-        ".",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv40.jpeg`,
     },
     {
       number: 41,
       title: "Scan het fietsnummer in de zoekbalk en open het verhuurorder door erop te klikken.",
-      instruction:
-        ".",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv41.jpeg`,
     },
     {
@@ -334,29 +296,25 @@ const VerhuurVelokadeeData = {
     {
       number: 43,
       title: "Klik op Verlengen",
-      instruction:
-        ".",
+      
       image:  `${import.meta.env.BASE_URL}/media/administrations/vv/vv43.jpeg`,
     },
     {
       number: 44,
       title: "Als het kansentarief van toepassing is, geef dan 80% korting via Korting",
-      instruction:
-        ".",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv44.jpeg`,
     },
     {
       number: 45,
       title: "Klik vervolgens op Digitaal handtekenen",
-      instruction:
-        ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv45.jpeg`,
     },
     {
       number: 46,
       title: "Klik op Accepteer en Teken, de klant kan nu op het touchscreen tekenen.",
-      instruction:
-        ".",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv46.jpeg`,
     },
     {
@@ -369,8 +327,7 @@ const VerhuurVelokadeeData = {
     {
       number: 48,
       title: "Ga via Acties naar Offerte / Order",
-      instruction:
-        ".",
+      
        
       image:  `${import.meta.env.BASE_URL}/media/administrations/vv/vv48.jpeg`,
     },
@@ -388,23 +345,20 @@ const VerhuurVelokadeeData = {
     {
       number: 50,
       title: "Klik op Reken de order af",
-      instruction:
-        ".",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv50.jpeg`,
     },
     {
       number: 51,
       title: "Fiets aanmelden voor afbraak / Ga naar Voorraad > bewerkingen > afkeuren",
-      instruction:
-         ".",
+     
          warning:["Teurg naar  [STEP:1]"],
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv51.jpeg`,
     },
     {
       number: 52,
       title: "Kies Nieuw" ,
-      instruction:
-        ".",
+     
         
        
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv52.jpeg`,
@@ -412,15 +366,13 @@ const VerhuurVelokadeeData = {
     {
       number: 53,
       title: "Vul hier het type in van het product (bv. Velokadee – 16 inch), dan wordt het aantal ook automatisch ingevuld.",
-      instruction:
-        ".",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv53.jpeg`,
     },
     {
       number: 54,
       title: "Vul tenslotte het serienummer van de fiets voor afbraak in en klik op de knop ‘Bevestigen’.",
-      instruction:
-        ".",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/vv/vv54.jpeg`,
     }
     
@@ -491,7 +443,7 @@ function VerhuurVelokadee({
     : [instruction];
 
   return (
-    <ul className="list-disc pl-6 space-y-2">
+    <ul className="list-none pl-6 space-y-2">
       {instructions.map((item, index) => {
         if (typeof item !== "string") {
           return <li key={index}>{item}</li>;
@@ -558,7 +510,7 @@ function VerhuurVelokadee({
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700 cursor-pointer"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
 
           <div className="flex items-center gap-2 text-sm text-gray-500">
@@ -658,9 +610,7 @@ function VerhuurVelokadee({
 
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+            
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -674,7 +624,7 @@ function VerhuurVelokadee({
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+                Uw browser ondersteunt geen videoweergave.
 
               </video>
 
@@ -687,9 +637,7 @@ function VerhuurVelokadee({
 
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+           
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -703,7 +651,7 @@ function VerhuurVelokadee({
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+                Uw browser ondersteunt geen videoweergave.
 
               </video>
 
@@ -750,7 +698,7 @@ function VerhuurVelokadee({
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+             {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -766,7 +714,7 @@ function VerhuurVelokadee({
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700 ">
@@ -799,7 +747,7 @@ function VerhuurVelokadee({
               cursor-pointer
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === VerhuurVelokadeeData.steps.length - 1 ? (
@@ -817,7 +765,7 @@ function VerhuurVelokadee({
                 cursor-pointer
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -835,7 +783,7 @@ function VerhuurVelokadee({
                 cursor-pointer
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

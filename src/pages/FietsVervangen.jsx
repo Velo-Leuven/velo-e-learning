@@ -13,8 +13,7 @@ video: `${import.meta.env.BASE_URL}media/administrations/fvd/fvdvideo.mp4`,
     {
       number: 1,
       title: "klik op fiets gebruiker",
-      instruction:
-        ".......................",
+      
         
         
       image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd1.jpeg`,
@@ -23,56 +22,49 @@ video: `${import.meta.env.BASE_URL}media/administrations/fvd/fvdvideo.mp4`,
     {
       number: 2,
       title: "Vul nummer gestolen fiets in ",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd2.jpeg`,
     },
 
     {
       number: 3,
       title: "Klik op blauwe naam klant",
-      instruction:
-        ".................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd3.jpeg`,
     },
 
     {
       number: 4,
       title: "Klik op abonnementen",
-      instruction:
-        "....................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd4.jpeg`,
     },
 
     {
       number: 5,
       title: "Controleer het abonnement en klik op [Nieuw]",
-      instruction:
-      ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd5.jpeg`,
     },
 
     {
       number: 6,
       title: "Maak een nieuwe fietsgebruiker aan",
-      instruction:
-       " ................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd6.jpeg`,
     },
     {
         number: 7,
         title: "Voeg de fiets toe zoals altijd, bevestig en haal op",
         
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd7.jpeg`,
     },
     {
         number: 8,
         title: "Bevestig de ophaling",
         
-        instruction:
-          "...",
+       
          
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd8.jpeg`,
     },
@@ -80,51 +72,44 @@ video: `${import.meta.env.BASE_URL}media/administrations/fvd/fvdvideo.mp4`,
         number: 9,
         title: "Klik op abonnementen ",
         
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd9.jpeg`,
     },
     {
         number: 10,
         title: "Maak een nieuw abonnement aan en selecteer de huurder die een vervangfiets nodig heeft",
         
-        instruction:
-          ".................",
+       
         image:  `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd10.jpeg`,
     },
     {
         number: 11,
         title: "Selecteer de juiste fiets in het verhuurorder (staat bovenaan en of op morgen)",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd11.jpeg`,
     },
     {
         number: 12,
         title: "Kopieer het vorige abonnement, namelijk de einddatum, de studentsoort en het studentennummer",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd12.jpeg`,
     },
     {
         number: 13,
         title: "Klik op de lijn Huur Tweedehandsfiets op Kort._ en vul 100 in, zo geef je 100_ korting op de huur. Laat dan tekenen",
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd13.jpeg`,
     },
     {
         number: 14,
         title: "In de kassa klik je op order, en dan de laatst aangemaakte. Dit is enkel een waarborg",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd14.jpeg`,
     },
     {
         number: 15,
         title: "Je kassaorder ziet er nu zo uit. Reken af zoals altijd.",
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/fvd/fvd15.jpeg`,
     },
    
@@ -200,7 +185,7 @@ useEffect(() => {
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
           <div className="flex items-center gap-2 text-sm text-gray-500">
 
@@ -295,9 +280,7 @@ useEffect(() => {
         {currentStep === 0 && FietsVervangenData.video && (
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+            
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -310,7 +293,7 @@ useEffect(() => {
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+               Uw browser ondersteunt de video tag.
               </video>
 
             </div>
@@ -354,7 +337,7 @@ useEffect(() => {
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -368,7 +351,7 @@ useEffect(() => {
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -398,7 +381,7 @@ useEffect(() => {
               disabled:opacity-40
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === FietsVervangenData.steps.length - 1 ? (
@@ -415,7 +398,7 @@ useEffect(() => {
                 hover:bg-gray-700
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -432,7 +415,7 @@ useEffect(() => {
                 hover:bg-gray-700
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

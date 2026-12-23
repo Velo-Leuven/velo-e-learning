@@ -20,40 +20,35 @@ const fietsverplaatsenData = {
     {
       number: 2,
       title: "Scan de barcode",
-      instruction:
-        ".................",
+     
       image:  `${import.meta.env.BASE_URL}/media/administrations/fv/fv2.jpeg`,
     },
 
     {
       number: 3,
       title: "Klik op de info",
-      instruction:
-        ".................",
+      
       image:  `${import.meta.env.BASE_URL}/media/administrations/fv/fv3.jpeg`,
     },
 
     {
       number: 4,
       title: "Klik op Aanvinken -> Fietsen verplaatsen knop",
-      instruction:
-        "....................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/fv/fv4.jpeg`,
     },
 
     {
       number: 5,
       title: "Scan de locatie",
-      instruction:
-        ".............",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fv/fv5.jpeg`,
     },
 
     {
       number: 6,
       title: "Klik op Bevestigen knop",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/fv/fv6.jpeg`,
     }
 
@@ -144,7 +139,7 @@ function FietsVerplaatsen({
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700 cursor-pointer"
           >
-            ← Back
+            ← Terug naar Administratie
           </button>
 
            <div className="flex items-center gap-2 text-sm text-gray-500">
@@ -244,9 +239,7 @@ function FietsVerplaatsen({
 
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+         
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -260,7 +253,7 @@ function FietsVerplaatsen({
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+              Uw browser does not support the video tag.
 
               </video>
 
@@ -307,7 +300,7 @@ function FietsVerplaatsen({
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -323,7 +316,7 @@ function FietsVerplaatsen({
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -356,7 +349,7 @@ function FietsVerplaatsen({
               cursor-pointer
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === fietsverplaatsenData.steps.length - 1 ? (
@@ -374,7 +367,7 @@ function FietsVerplaatsen({
                 cursor-pointer
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -392,7 +385,7 @@ function FietsVerplaatsen({
                 cursor-pointer
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

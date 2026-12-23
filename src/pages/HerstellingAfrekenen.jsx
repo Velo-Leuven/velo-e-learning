@@ -13,8 +13,7 @@ video: `${import.meta.env.BASE_URL}media/administrations/ha/havideo.mp4`,
     {
       number: 1,
       title: "klik op Kassa",
-      instruction:
-        ".......................",
+      
         
         
       image: `${import.meta.env.BASE_URL}/media/administrations/ha/ha1.jpeg`,
@@ -23,32 +22,28 @@ video: `${import.meta.env.BASE_URL}media/administrations/ha/havideo.mp4`,
     {
       number: 2,
       title: "Klik op Kassa Openen",
-      instruction:
-        ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/ha/ha2.jpeg`,
     },
 
     {
       number: 3,
       title: "klik op Acties knop",
-      instruction:
-        ".................",
+      
         image: `${import.meta.env.BASE_URL}/media/administrations/ha/ha3.jpeg`,
     },
 
     {
       number: 4,
       title: "Klik op Offerte / Order",
-      instruction:
-        "....................",
+      
       image: `${import.meta.env.BASE_URL}/media/administrations/ha/ha4.jpeg`,
     },
 
     {
       number: 5,
       title: "Zoek de klant op naam en klik op de klant",
-      instruction:
-      ".................",
+     
       image: `${import.meta.env.BASE_URL}/media/administrations/ha/ha5.jpeg`,
     },
 
@@ -65,16 +60,14 @@ video: `${import.meta.env.BASE_URL}media/administrations/ha/havideo.mp4`,
         number: 7,
         title: "Klik op Betaling",
         
-        instruction:
-          ".................",
+       
         image: `${import.meta.env.BASE_URL}/media/administrations/ha/ha7.jpeg`,
     },
     {
         number: 8,
         title: "Kies de betaalmethode",
         
-        instruction:
-          "...",
+        
            warning: "Enkel kas, kaartbetaling of payconiq (transactielijst moet open zijn).",
         image: `${import.meta.env.BASE_URL}/media/administrations/ha/ha8.jpeg`,
     },
@@ -82,16 +75,14 @@ video: `${import.meta.env.BASE_URL}media/administrations/ha/havideo.mp4`,
         number: 9,
         title: "Klik op Bevestigen",
         
-        instruction:
-          ".................",
+        
         image: `${import.meta.env.BASE_URL}/media/administrations/ha/ha9.jpeg`,
     },
     {
         number: 10,
         title: "Betaling is voltooid",
         
-        instruction:
-          ".................",
+        
         image:  `${import.meta.env.BASE_URL}/media/administrations/ha/ha10.jpeg`,
     }
    
@@ -167,7 +158,7 @@ useEffect(() => {
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
           >
-            ← Back
+            ← Terug narr Administratie
           </button>
          <div className="flex items-center gap-2 text-sm text-gray-500">
 
@@ -262,9 +253,7 @@ useEffect(() => {
         {currentStep === 0 && HerstellingData.video && (
           <div className="mt-10">
 
-            <h2 className="mb-4 text-xl font-semibold text-red-600">
-              🎥 Instructional Video
-            </h2>
+           
 
             <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
 
@@ -277,7 +266,7 @@ useEffect(() => {
                   type="video/mp4"
                 />
 
-                Your browser does not support video playback.
+              Uw browser ondersteunt de video tag.
               </video>
 
             </div>
@@ -321,7 +310,7 @@ useEffect(() => {
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              {step.instruction && step.instruction !== "" ? "Instructies:" : ""}
             </h3>
 
             <div className="mt-3 text-lg leading-8 text-gray-600">
@@ -335,7 +324,7 @@ useEffect(() => {
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <div className="mt-2 text-yellow-700">
@@ -365,7 +354,7 @@ useEffect(() => {
               disabled:opacity-40
             "
           >
-            ← Previous
+            ← Terug
           </button>
 
           {currentStep === HerstellingData.steps.length - 1 ? (
@@ -382,7 +371,7 @@ useEffect(() => {
                 hover:bg-gray-700
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooi Procedure
             </button>
 
           ) : (
@@ -399,7 +388,7 @@ useEffect(() => {
                 hover:bg-gray-700
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}
