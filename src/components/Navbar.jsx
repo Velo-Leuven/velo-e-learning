@@ -76,14 +76,14 @@ function Navbar({
               onClick={onTechnicalTrainingClick}
               className={navClass("Technical Training")}
             >
-              Technical Training
+              Technische Training
             </button>
 
             <button
               onClick={onTechnicalForTalentClick}
               className={navClass("Technical For Talent")}
             >
-              Technical For Talent
+              Talent Voor Techniek
             </button>
 
             {/* Logout */}

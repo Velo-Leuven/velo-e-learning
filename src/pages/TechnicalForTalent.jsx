@@ -1053,7 +1053,7 @@ const filteredChapters = chapters.filter((chapter) =>
             onClick={() => setSelectedChapter(null)}
             className="mb-6 cursor-pointer rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
           >
-            ← Back to Chapters
+            ← Terug naar hoofdstukken
           </button>
 
           <div className="mb-6">
@@ -1096,12 +1096,12 @@ const filteredChapters = chapters.filter((chapter) =>
           onClick={onBack}
           className="mb-8 cursor-pointer rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
         >
-          ← Back
+          ← Terug naar E-learning
         </button>
 
         <div className="mb-10 text-center">
           <h1 className="text-4xl font-bold text-red-500">
-            Technical for Talent
+            Talent Voor Techniek
           </h1>
 
           <p className="mt-3 text-2xl text-white font-serif tracking-wide background-clip-text  bg-gradient-to-r from-red-200 to-pink-800">

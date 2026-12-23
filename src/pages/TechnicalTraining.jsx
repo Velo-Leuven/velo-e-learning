@@ -132,7 +132,7 @@ function TechnicalTraining({
             cursor-pointer
           "
         >
-          ← Back to E-Learning
+          ← Terug naar E-Learning
         </button>
 
         {/* Header */}
@@ -140,7 +140,7 @@ function TechnicalTraining({
 
           
           <h2 className="mt-2 text-3xl font-bold text-red-500">
-            TECHNICAL TRAINING
+            TECHNISCHE TRAINING
           </h2>
 
           <p className="mt-6 text-2xl font-bold text-white font-serif tracking-wide background-clip-text  bg-gradient-to-r from-red-200 to-pink-800">

@@ -13,12 +13,12 @@ const ServiceTypes = [
   },
   {
     id: 2,
-    name: "Technical Training",
+    name: "Technische Training",
     icon: "🔧",
   },
   {
     id: 3,
-    name: "Technical For Talent",
+    name: "Talent Voor Techniek",
     icon: "🎓",
   },
   // {
@@ -53,7 +53,7 @@ function VeloELearning() {
   // Go to Technical Training
   const handleTechnicalTraining = () => {
     const technicalTraining = ServiceTypes.find(
-      (service) => service.name === "Technical Training"
+      (service) => service.name === "Technische Training"
     );
 
     setSelectedService(technicalTraining);
@@ -61,7 +61,7 @@ function VeloELearning() {
   // Go to Technical Training
   const handleTechnicalForTalent = () => {
     const technicalfortalent = ServiceTypes.find(
-      (service) => service.name === "Technical For Talent"
+      (service) => service.name === "Talent Voor Techniek"
     );
 
     setSelectedService(technicalfortalent);
@@ -69,7 +69,7 @@ function VeloELearning() {
   // Show Technical Training
   if (
     selectedService &&
-    selectedService.name === "Technical Training"
+    selectedService.name === "Technische Training"
   ) {
     return (
       <TechnicalTraining
@@ -83,7 +83,7 @@ function VeloELearning() {
   }
   if(
     selectedService &&
-    selectedService.name==="Technical For Talent"
+    selectedService.name==="Talent Voor Techniek"
   ){
     return(
       <TechnicalForTalent
