@@ -17,6 +17,9 @@ import FietsVerplaatsen from "./FietsVerplaatsen";
 import FietsVervangen from "./FietsVervangen";
 import FietsVerlengen from "./FietsVerlengen";
 import OphalingFietsHerstelling from "./OphalingFietsHerstelling";
+import FietsProduceren from "./herstellers/FietsProduceren";
+import FietsVerdeling from "./herstellers/FietsVerdeling";
+import Fietsinleveren from "./herstellers/Fietsinleveren";
 
 
 const adminTypes = [
@@ -115,7 +118,23 @@ const adminTypes = [
     name:" Ophaling Fiets uit Herstelling",
     icon:"🔩",
     category: "Fiets",
-  }
+  },
+  {id:17,
+    name:"Fiets Produceren",
+    icon:"🏭",
+    category: "Herstellers",
+  },
+  {id:18,
+    name:"Fiets Verdeling",
+    icon:"🚚",
+    category: "Herstellers",
+  },
+  {
+    id:19,
+    name: "Fiets Inleveren",
+    icon:"🚚",
+    category: "Herstellers"
+  },
 ];
 
 function Administration({
@@ -423,6 +442,58 @@ const filteredAdminTypes =
       />
     )
   }
+  //Fiets Produceren
+  if(
+    selectedAdmin&&
+    selectedAdmin.name==="Fiets Produceren"
+  ){
+    return(
+      <FietsProduceren
+        icon={selectedAdmin.icon}
+        admin={selectedAdmin}
+        onBack={handleBack}
+        onHomeClick={onHomeClick}
+        onAdministrationClick={handleAdministrationClick}
+        onTechnicalTrainingClick={onTechnicalTrainingClick}
+         onTechnicalForTalentClick={onTechnicalForTalentClick}
+      />
+    )
+  }
+  //Fiets Verdelen
+  if(
+    selectedAdmin&&
+    selectedAdmin.name==="Fiets Verdeling"
+  ){
+    return(
+      <FietsVerdeling
+        icon={selectedAdmin.icon}
+        admin={selectedAdmin}
+        onBack={handleBack}
+        onHomeClick={onHomeClick}
+        onAdministrationClick={handleAdministrationClick}
+        onTechnicalTrainingClick={onTechnicalTrainingClick}
+         onTechnicalForTalentClick={onTechnicalForTalentClick}
+      />
+    )
+  }
+
+  //Fiets Inleveren
+  if(
+    selectedAdmin&&
+    selectedAdmin.name==="Fiets Inleveren"
+  ){
+    return(
+      <Fietsinleveren
+        icon={selectedAdmin.icon}
+        admin={selectedAdmin}
+        onBack={handleBack}
+        onHomeClick={onHomeClick}
+        onAdministrationClick={handleAdministrationClick}
+        onTechnicalTrainingClick={onTechnicalTrainingClick}
+         onTechnicalForTalentClick={onTechnicalForTalentClick}
+      />
+    )
+  }
 
   return (
     <div
@@ -475,7 +546,7 @@ const filteredAdminTypes =
             Wat wil je doen?
           </p>
           <div className="mt-6 flex justify-center gap-3">
-  {["Alles", "Fiets", "Kassa"].map((filter) => (
+  {["Alles", "Fiets", "Kassa","Herstellers"].map((filter) => (
     <button
       key={filter}
       onClick={() => setSelectedFilter(filter)}
