@@ -5,16 +5,16 @@ import Navbar from "../components/Navbar";
 const procedures = [
   {
     id: 1,
-    name: "Change Front Wheel",
+    name: "Vervang Voorwiel",
     icon: "🚲",
-    difficulty: "Medium",
+    difficulty: "Midden",
     time: "10 min",
   },
   {
     id: 2,
-    name: "Change Rear Wheel",
+    name: "Vervang Achterwiel",
     icon: "🚲",
-    difficulty: "Advanced",
+    difficulty: "Geavanceerd",
     time: "20 min",
   },
 ];
@@ -97,7 +97,7 @@ function WheelProcedures({
           onClick={onBack}
           className="mb-8 flex cursor-pointer items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
         >
-          ← Back to repair categories
+          ← Terug naar categorieën
         </button>
 
         {/* Header */}
@@ -141,7 +141,7 @@ function WheelProcedures({
                   </p>
 
                   <p className="mt-1 text-gray-500">
-                    Difficulty: {procedure.difficulty}
+                    Moeilijkheid: {procedure.difficulty}
                   </p>
                 </div>
               </div>

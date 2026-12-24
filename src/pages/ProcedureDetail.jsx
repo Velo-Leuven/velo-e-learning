@@ -1,9 +1,9 @@
  import React, { useState, useEffect } from "react";
 import Navbar from "../components/Navbar";
 const procedureData = {
-  "Change Front Wheel": {
-    difficulty: "Medium",
-    time: "10 minutes",
+  "Vervang Voorwiel": {
+    difficulty: "Midden",
+    time: "10 minuten",
 
     tools: [
       "Steeksleutel (15 mm)",
@@ -72,9 +72,9 @@ const procedureData = {
    video: `${import.meta.env.BASE_URL}media/administrations/fh/`,
   },
 
-  "Change Rear Wheel": {
-    difficulty: "Advanced",
-    time: "20 minutes",
+  "Vervang Achterwiel": {
+    difficulty: "Geavanceerd",
+    time: "20 minuten",
 
     tools: [
       "Allen key",
@@ -194,7 +194,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
             onClick={onBack}
             className="flex items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700 cursor-pointer"
           >
-            ← Back
+            ← Terug naar Procedures
           </button>
 
           <span className="text-sm text-gray-500">
@@ -210,9 +210,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
         {/* Procedure header */}
         <div className="text-center">
 
-          <div className="text-6xl">
-            🚲
-          </div>
+          
 
           <h1 className="mt-5 text-4xl font-bold text-red-600">
             {procedure.name}
@@ -229,7 +227,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
 
           <div className="rounded-xl bg-white p-5 text-center shadow-sm">
             <p className="text-sm text-gray-500">
-              Difficulty
+              Moeilijkheidsgraad
             </p>
 
             <p className="mt-2 font-semibold">
@@ -239,7 +237,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
 
           <div className="rounded-xl bg-white p-5 text-center shadow-sm">
             <p className="text-sm text-gray-500">
-              Estimated time
+              Tijd
             </p>
 
             <p className="mt-2 font-semibold">
@@ -249,7 +247,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
 
           <div className="rounded-xl bg-white p-5 text-center shadow-sm">
             <p className="text-sm text-gray-500">
-              Progress
+              Voltooiing
             </p>
 
             <p className="mt-2 font-semibold">
@@ -281,9 +279,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
 {currentStep === 0 && data.video && (
   <div className="mt-10">
     
-    <h2 className="mb-4 text-xl font-semibold text-red-600">
-      🎥 Instructional Video
-    </h2>
+   
 
     <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
       <video
@@ -295,7 +291,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
           type="video/mp4"
         />
 
-        Your browser does not support video playback.
+        Uw browser ondersteunt de video tag.
       </video>
     </div>
 
@@ -307,7 +303,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
           <div className="mt-10 rounded-2xl bg-white p-6 shadow-sm">
 
             <h2 className="text-xl font-semibold">
-              🔧 Tools Required
+              🔧 Benodigde gereedschappen
             </h2>
 
             <ul className="mt-4 space-y-3">
@@ -357,7 +353,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
           <div className="mt-8">
 
             <h3 className="text-lg font-semibold">
-              Instructions
+              Instructies
             </h3>
 
             <p className="mt-3 text-lg leading-8 text-gray-600">
@@ -371,7 +367,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
             <div className="mt-6 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
 
               <p className="font-semibold text-yellow-800">
-                ⚠️ Important
+                ⚠️ Belangrijk
               </p>
 
               <p className="mt-2 text-yellow-700">
@@ -402,7 +398,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
               cursor-pointer
             "
           >
-            ← Previous
+            ← Vorige
           </button>
 
           {currentStep === data.steps.length - 1 ? (
@@ -420,7 +416,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
                 cursor-pointer
               "
             >
-              ✓ Complete Procedure
+              ✓ Voltooien Procedure
             </button>
 
           ) : (
@@ -438,7 +434,7 @@ function ProcedureDetail({ procedure, admin, onBack, onHomeClick, onAdministrati
                 cursor-pointer
               "
             >
-              Next →
+              Volgende →
             </button>
 
           )}

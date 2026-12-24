@@ -10,32 +10,32 @@ import Navbar from "../components/Navbar";
 const repairCategories = [
   {
     id: 1,
-    name: "Wheel",
+    name: "Wielen",
     icon: "🔧",
   },
   {
     id: 2,
-    name: "Brake",
+    name: "Remmen",
     icon: "🛑",
   },
   {
     id: 3,
-    name: "Gear",
+    name: "Versnelling",
     icon: "⚙️",
   },
   {
     id: 4,
-    name: "Chain",
+    name: "Ketting",
     icon: "⛓️",
   },
   {
     id: 5,
-    name: "Tire",
+    name: "Banden",
     icon: "🛞",
   },
   {
     id: 6,
-    name: "Lights",
+    name: "Lichten",
     icon: "💡",
   },
 ];
@@ -61,7 +61,7 @@ function RepairCategories({
   };
 
   // Open Wheel procedures
-  if (selectedCategory?.name === "Wheel") {
+  if (selectedCategory?.name === "Wielen") {
     return (
       <WheelProcedures
         admin={selectedCategory}
@@ -76,7 +76,7 @@ function RepairCategories({
   }
 
   // Open Brake procedures
-  if (selectedCategory?.name === "Brake") {
+  if (selectedCategory?.name === "Remmen") {
     return (
       <BrakeCityBike
         admin={selectedCategory}
@@ -91,7 +91,7 @@ function RepairCategories({
   }
 
   // Open Gear procedures
-  if (selectedCategory?.name === "Gear") {
+  if (selectedCategory?.name === "Versnelling") {
     return (
       <GearCityBike
         admin={selectedCategory}
@@ -106,7 +106,7 @@ function RepairCategories({
   }
 
   // Open Chain procedures
-  if (selectedCategory?.name === "Chain") {
+  if (selectedCategory?.name === "Ketting") {
     return (
       <ChainCityBike
         admin={selectedCategory}
@@ -121,7 +121,7 @@ function RepairCategories({
   }
 
   // Open Tire procedures
-  if (selectedCategory?.name === "Tire") {
+  if (selectedCategory?.name === "Banden") {
     return (
       <TireCityBike
         admin={selectedCategory}
@@ -136,7 +136,7 @@ function RepairCategories({
   }
 
   // Open Lights procedures
-  if (selectedCategory?.name === "Lights") {
+  if (selectedCategory?.name === "Lichten") {
     return (
       <LightsCityBike
         admin={selectedCategory}
@@ -172,7 +172,7 @@ function RepairCategories({
           onClick={onBack}
           className="mb-8 flex cursor-pointer items-center gap-2 rounded-lg bg-gray-800 px-5 py-3 text-white transition hover:bg-gray-700"
         >
-          ← Back
+          ← Terug naar Technische Training
         </button>
 
         {/* Header */}
